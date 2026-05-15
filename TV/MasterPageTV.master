@@ -1,0 +1,473 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPageTV.master.cs" Inherits="TV_MasterPageTV" %>
+
+<%@ Register Assembly="AjaxControlToolkit" Namespace="AjaxControlToolkit" TagPrefix="cc1" %>
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <meta charset="utf-8" />
+    <title></title>
+    <meta name="description" content="" />
+    <meta name="Author" content="Dorin Grigoras [www.stepofweb.com]" />
+
+    <!-- mobile settings -->
+    <meta name="viewport" content="width=device-width, maximum-scale=1, initial-scale=1, user-scalable=0" />
+    <!--[if IE]><meta http-equiv='X-UA-Compatible' content='IE=edge,chrome=1'><![endif]-->
+
+    <!-- WEB FONTS : use %7C instead of | (pipe) -->
+    <link
+        href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600%7CRaleway:300,400,500,600,700%7CLato:300,400,400italic,600,700"
+        rel="stylesheet" type="text/css" />
+
+    <!-- CORE CSS -->
+    <link href="assets/plugins/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+
+    <!-- REVOLUTION SLIDER -->
+    <link href="assets/plugins/slider.revolution/css/extralayers.css" rel="stylesheet" type="text/css" />
+    <link href="assets/plugins/slider.revolution/css/settings.css" rel="stylesheet" type="text/css" />
+
+    <!-- THEME CSS -->
+    <link href="assets/css/essentials.css" rel="stylesheet" type="text/css" />
+    <link href="assets/css/layout.css" rel="stylesheet" type="text/css" />
+    
+    <!-- JAVASCRIPT FILES -->   
+    <script src="assets/plugins/jquery/jquery-3.3.1.min.js"></script>
+    
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+
+    <style>
+        .TV .info-bar div.row>div i{
+            float:none;
+        }
+         .TV .info-bar .container .row{
+             text-align:center;
+         }
+         .TV .info-bar .container .row a {
+    cursor: pointer;
+}
+    </style>
+</head>
+<body class="smoothscroll enable-animation TV">
+        <div>
+            <!-- SLIDE TOP -->
+            <div id="topBar" class="success">
+                <div class="container">
+                    <!-- right -->
+                    <ul class="top-links list-inline float-right">
+                        <li class="text-welcome hidden-xs-down">
+                           <%-- Welcome Khaliq --%>
+                            <strong></strong></li>
+
+
+                        <li class="divider"></li>
+                        <li class="hidden-xs-down"><a href="/Register.aspx">REGISTER</a></li>
+                        <li class="hidden-xs-down"><a href="/Login.aspx">LOGIN</a></li>
+                        <li class="hidden-xs-down"><a href="/Support.aspx">SUPPORT</a></li>
+
+                    </ul>
+                    <!-- left -->
+                    <ul class="top-links list-inline">
+                        <li class="hidden-xs-down"><a href="Faq.html">FAQ</a></li>
+                        <li>
+                            <a class="dropdown-toggle no-text-underline" data-toggle="dropdown" href="#">
+                                <img class="flag-lang"
+                                    src="assets/images/us.jpg" width="16" height="11" alt="lang" />
+                                ENGLISH</a>
+                            <ul class="dropdown-langs dropdown-menu">
+                                <li>
+                                    <a tabindex="-1" href="#">
+                                        <img class="flag-lang" src="assets/images/us.jpg" width="16" height="11" alt="lang" />
+                                        ENGLISH
+                                    </a>
+                                </li>
+                                <li class="divider"></li>
+                                <li><a tabindex="-1" href="#">
+                                    <img class="flag-lang" src="assets/images/mx.jpg" width="16" height="11"
+                                        alt="lang" />
+                                    SPANISH</a></li>
+                            </ul>
+                        </li>
+
+                    </ul>
+
+                </div>
+            </div>
+            <!-- /SLIDE TOP -->
+
+
+            <div id="header" class="navbar-toggleable-md sticky clearfix">
+
+                <!-- SEARCH HEADER -->
+                <div class="search-box over-header">
+                    <a id="closeSearch" href="#" class="fa fa-remove"></a>
+
+                    <form action="#" method="get">
+                        <input type="text" class="form-control" placeholder="SEARCH" />
+                    </form>
+                </div>
+                <!-- /SEARCH HEADER -->
+                <!-- TOP NAV -->
+                <header id="topNav">
+                    <div class="container">
+
+
+                        <button class="btn btn-mobile" data-toggle="collapse" data-target=".nav-main-collapse">
+                            <i class="fa fa-bars"></i>
+                        </button>
+
+
+                        <ul class="float-right nav nav-pills nav-second-main">
+
+
+                            <li class="search">
+                                <a href="javascript:;">
+                                    <i class="fa fa-search"></i>
+                                </a>
+                            </li>
+
+
+                        </ul>
+
+                        <a class="logo float-left" href="../Index.aspx">
+                            <img src="assets/images/TelericLogoFinal Resize.png" alt="Tlogo" />
+                        </a>
+
+
+
+                        <div class="navbar-collapse collapse float-right nav-main-collapse">
+                            <nav class="nav-main">
+                                <ul id="topMain" class="nav nav-pills nav-main">
+                                    <li class="dropdown active">
+                                        <!-- HOME -->
+                                        <a href="DefaultNew.aspx">HOME
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="TVPackagesNew.aspx">TV PACKAGES
+                                        </a>
+                                    </li>
+
+
+
+                                    <li class="dropdown active">
+                                        <a href="Internet.aspx">EXPERIENCE
+                                        </a>
+                                        <ul class="dropdown-menu">
+                                            <li>
+                                                <a href="dvr.html">DVR</a>
+                                            </li>
+                                            <li>
+                                                <a href="allHD4K.aspx">ALL HD/4K</a>
+                                            </li>
+                                            <li>
+                                                <a href="OnDemand.aspx">ON DEMAND</a>
+                                            </li>
+                                        </ul>
+                                </ul>
+                            </nav>
+                        </div>
+                    </div>
+                </header>
+                <!-- /Top Nav -->
+
+            </div>
+
+            <asp:ContentPlaceHolder ID="body" runat="server">
+            </asp:ContentPlaceHolder>
+
+
+
+            <!-- FOOTER -->
+            <footer id="footer">
+                <div class="container">
+
+                    <div class="row">
+
+                        <div class="col-md-3">
+                            <!-- Footer Logo -->
+                            <img class="footer-logo" src="assets/images/TelericLogoFinal Resize.jpg" alt="" />
+
+                            <!-- Small Description -->
+                            <p>Pioneers in back haul massive data transport.</p>
+
+                            <!-- Contact Address -->
+                            <address>
+                                <ul class="list-unstyled">
+                                    <li class="footer-sprite address">710 E. Ogden Ave, Suite 220<br>
+                                        Naperville, IL 60563<br>
+                                        Phone: 630-382-8601
+
+								<li class="footer-sprite email">
+                                    <a href="mailto:support@yiteleric.com">support@iteleric.com</a>
+                                </li>
+                                </ul>
+                            </address>
+                            <!-- /Contact Address -->
+
+                        </div>
+
+                        <div class="col-md-2">
+
+                            <!-- Links -->
+                            <h4 class="letter-spacing-1">EXPLORE </h4>
+                            <ul class="footer-links list-unstyled">
+                                <li><a href="Index.html">Home</a></li>
+                                <li><a href="Register.aspx">Sign Up</a></li>
+                                <li><a href="Pricing.aspx">Pricing</a></li>
+                                <li><a href="custompackage.aspx">Orders</a></li>
+                                <li><a href="Support.aspx">Support</a></li>
+                                <li><a href="ContactUs.aspx">Contact us</a></li>
+                                <li><a href="Residential.aspx">Residential</a></li>
+
+
+                            </ul>
+                            <!-- /Links -->
+
+                        </div>
+
+                        <div class="col-md-3">
+
+                            <!-- Links -->
+                            <h4 class="letter-spacing-1">EXPLORE </h4>
+                            <ul class="footer-links list-unstyled">
+                                <li><a href="Business.aspx">Business</a></li>
+
+                                <li><a href="CommercialManager.aspx">Commercial Manager</a></li>
+                                <li><a href="ExpansionPlans.aspx">Expansion Plans</a></li>
+                                <li><a href="FranchiseOpportunities.aspx">Franchise Opportunities</a></li>
+                                <li><a href="WorkforUs.aspx">Work for Us</a></li>
+                                <li><a href="https://iteleric.blogspot.com/">Blog</a></li>
+
+                                <li><a href="History.aspx">History</a></li>
+
+                            </ul>
+                            <!-- /Links -->
+
+                        </div>
+
+
+                        <div class="col-md-4">
+
+                            <!-- Newsletter Form -->
+                            <h4 class="letter-spacing-1">KEEP IN TOUCH</h4>
+                            <p>Subscribe to Our Newsletter to get Important News &amp; Offers</p>
+
+                            <form class="validate" action="php/newsletter.php" method="post" data-success="Subscribed! Thank you!"
+                                data-toastr-position="bottom-right">
+                                <div class="input-group">
+                                    <span class="input-group-addon"><i class="fa fa-envelope"></i></span>
+                                    <input type="email" id="email" name="email" class="form-control required"
+                                        placeholder="Enter your Email">
+                                    <span class="input-group-btn">
+                                        <button class="btn btn-success" type="submit">Subscribe</button>
+                                    </span>
+                                </div>
+                            </form>
+                            <!-- /Newsletter Form -->
+
+                            <!-- Social Icons -->
+                            <div class="mt-20">
+                                <a href="#" class="social-icon social-icon-border social-facebook float-left" data-toggle="tooltip"
+                                    data-placement="top" title="Facebook">
+
+                                    <i class="icon-facebook"></i>
+                                    <i class="icon-facebook"></i>
+                                </a>
+
+                                <a href="#" class="social-icon social-icon-border social-twitter float-left" data-toggle="tooltip"
+                                    data-placement="top" title="Twitter">
+                                    <i class="icon-twitter"></i>
+                                    <i class="icon-twitter"></i>
+                                </a>
+
+                                <a href="#" class="social-icon social-icon-border social-gplus float-left" data-toggle="tooltip"
+                                    data-placement="top" title="Google plus">
+                                    <i class="icon-gplus"></i>
+                                    <i class="icon-gplus"></i>
+                                </a>
+
+                                <a href="#" class="social-icon social-icon-border social-linkedin float-left" data-toggle="tooltip"
+                                    data-placement="top" title="Linkedin">
+                                    <i class="icon-linkedin"></i>
+                                    <i class="icon-linkedin"></i>
+                                </a>
+
+                                <a href="#" class="social-icon social-icon-border social-rss float-left" data-toggle="tooltip"
+                                    data-placement="top" title="Rss">
+                                    <i class="icon-rss"></i>
+                                    <i class="icon-rss"></i>
+                                </a>
+
+                            </div>
+                            <!-- /Social Icons -->
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="copyright">
+                    <div class="container">
+                        <ul class="float-right m-0 list-inline mobile-block">
+                            <li><a href="PrivacyandTerms.aspx">Privacy
+						<li>&bull;</li>
+                                Terms &amp; Conditions</a></li>
+                        </ul>
+                        &copy; All Rights Reserved, Teleric Corporation
+                    </div>
+                </div>
+            </footer>
+            <!-- /FOOTER -->
+            <!-- /wrapper -->
+
+
+            <!-- 
+			SIDE card 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+		-->
+            <div id="sidepanel" class="sidepanel-light">
+                <a id="sidepanel_close" href="#">
+                    <!-- close -->
+                    <i class="fa fa-remove"></i>
+                </a>
+
+                <div class="sidepanel-content">
+                    <h2 class="sidepanel-title">Explore Smarty</h2>
+
+                    <!-- SIDE NAV -->
+                    <ul class="list-group">
+
+                        <li class="list-group-item">
+                            <a href="#">
+                                <i class="ico-category et-heart"></i>
+                                ABOUT US
+                            </a>
+                        </li>
+                        <li class="list-group-item list-toggle">
+                            <!-- add "active" to stay open on page load -->
+                            <a data-toggle="collapse" data-parent="#sidebar-nav" href="#collapse-1" class="collapsed">
+                                <i class="ico-dd icon-angle-down">
+                                    <!-- Drop Down Indicator -->
+                                </i>
+                                <i class="ico-category et-strategy"></i>
+                                PORTFOLIO
+                            </a>
+                            <ul id="collapse-1" class="list-unstyled collapse">
+                                <!-- add "in" to stay open on page load -->
+                                <li><a href="#"><i class="fa fa-angle-right"></i>1 COLUMN</a></li>
+                                <li class="active">
+                                    <span class="badge">New</span>
+                                    <a href="#"><i class="fa fa-angle-right"></i>2 COLUMNS</a>
+                                </li>
+                                <li><a href="#"><i class="fa fa-angle-right"></i>3 COLUMNS</a></li>
+                            </ul>
+                        </li>
+                        <li class="list-group-item list-toggle">
+                            <!-- add "active" to stay open on page load -->
+                            <a data-toggle="collapse" data-parent="#sidebar-nav" href="#collapse-2" class="collapsed">
+                                <i class="ico-dd icon-angle-down">
+                                    <!-- Drop Down Indicator -->
+                                </i>
+                                <i class="ico-category et-trophy"></i>
+                                PORTFOLIO
+                            </a>
+                            <ul id="collapse-2" class="list-unstyled collapse">
+                                <!-- add "in" to stay open on page load -->
+                                <li><a href="#"><i class="fa fa-angle-right"></i>SLIDER</a></li>
+                                <li class="active"><a href="#"><i class="fa fa-angle-right"></i>HEADERS</a></li>
+                                <li><a href="#"><i class="fa fa-angle-right"></i>FOOTERS</a></li>
+                            </ul>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#">
+                                <i class="ico-category et-happy"></i>
+                                BLOG
+                            </a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#">
+                                <i class="ico-category et-beaker"></i>
+                                FEATURES
+                            </a>
+                        </li>
+                        <li class="list-group-item">
+                            <a href="#">
+                                <i class="ico-category et-map-pin"></i>
+                                CONTACT
+                            </a>
+                        </li>
+
+                    </ul>
+                    <!-- /SIDE NAV -->
+
+                    <!-- social icons -->
+                    <div class="text-center mb-30 mt-30">
+
+                        <a href="#" class="social-icon social-icon-sm social-facebook" data-toggle="tooltip" data-placement="top"
+                            title="Facebook">
+                            <i class="icon-facebook"></i>
+                            <i class="icon-facebook"></i>
+                        </a>
+
+                        <a href="#" class="social-icon social-icon-sm social-twitter" data-toggle="tooltip" data-placement="top"
+                            title="Twitter">
+                            <i class="icon-twitter"></i>
+                            <i class="icon-twitter"></i>
+                        </a>
+
+                        <a href="#" class="social-icon social-icon-sm social-linkedin" data-toggle="tooltip" data-placement="top"
+                            title="Linkedin">
+                            <i class="icon-linkedin"></i>
+                            <i class="icon-linkedin"></i>
+                        </a>
+
+                        <a href="#" class="social-icon social-icon-sm social-rss" data-toggle="tooltip" data-placement="top"
+                            title="RSS">
+                            <i class="icon-rss"></i>
+                            <i class="icon-rss"></i>
+                        </a>
+
+                    </div>
+                    <!-- /social icons -->
+
+                </div>
+
+            </div>
+            <!-- /SIDE card -->
+
+
+            <!-- SCROLL TO TOP -->
+            <a href="#" id="toTop"></a>
+
+
+            <!-- PRELOADER -->
+            <div id="preloader">
+                <div class="inner">
+                    <span class="loader"></span>
+                </div>
+            </div>
+            <!-- /PRELOADER -->
+
+             <!-- JAVASCRIPT FILES -->
+            <script>var plugin_path = 'assets/plugins/';</script>            
+            <script src="assets/plugins/smoothscroll.js"></script>
+            <script src="assets/js/scripts.js"></script>
+
+            <!-- REVOLUTION SLIDER -->
+            <script src="assets/plugins/slider.revolution/js/jquery.themepunch.tools.min.js"></script>
+            <script src="assets/plugins/slider.revolution/js/jquery.themepunch.revolution.min.js"></script>
+            <script src="assets/js/view/demo.revolution_slider.js"></script>
+
+
+
+        </div>
+</body>
+</html>

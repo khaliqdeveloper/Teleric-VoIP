@@ -1,0 +1,14 @@
+{
+  // Use IntelliSense to learn about possible attributes.
+  // Hover to view descriptions of existing attributes.
+  // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "chrome",
+      "request": "launch",
+      "name": "Open Commercial.aspx",
+      "file": "c:\\Users\\Khaliq Rehman\\Dropbox\\My PC (DESKTOP-IAL2POU)\\Documents\\ProjectSoftware\\iteleric_7_7_2020\\VoIP\\Commercial.aspx"
+    }
+  ]
+}

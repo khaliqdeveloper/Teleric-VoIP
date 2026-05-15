@@ -1,0 +1,51 @@
+﻿<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title></title>
+</head>
+<body>
+    <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/angularjs/1.3.9/angular.min.js"></script>
+    <script type="text/javascript">
+        var app = angular.module('MyApp', [])
+        app.controller('MyController', function ($scope, $window) {
+            $scope.Fruits = [{
+                FruitId: 1,
+                Name: 'Apple',
+                Selected: false
+            }, {
+                FruitId: 2,
+                Name: 'Mango',
+                Selected: false
+            }, {
+                FruitId: 3,
+                Name: 'Orange',
+                Selected: false
+            }];
+
+            $scope.GetValue = function () {
+                var message = "";
+                for (var i = 0; i < $scope.Fruits.length; i++) {
+                    if ($scope.Fruits[i].Selected) {
+                        var fruitId = $scope.Fruits[i].FruitId;
+                        var fruitName = $scope.Fruits[i].Name;
+                        message += "Value: " + fruitId + " Text: " + fruitName + "\n";
+                    }
+                }
+
+                $window.alert(message);
+            }
+        });
+    </script>
+    <div ng-app="MyApp" ng-controller="MyController">
+        <div ng-repeat="fruit in Fruits">
+            <label for="chkCustomer_{{fruit.FruitId}}">
+                <input id="chkCustomer_{{fruit.FruitId}}" type="checkbox" ng-model="fruit.Selected" />
+                {{fruit.Name}}
+            </label>
+        </div>
+        <br />
+        <br />
+        <input type="button" value="Get" ng-click="GetValue()" />
+    </div>
+</body>
+</html>

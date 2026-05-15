@@ -1,0 +1,726 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="NewTheme.master.cs" Inherits="MasterPage" %>
+<%@ Register Assembly="AjaxControlToolkit" Namespace="AjaxControlToolkit" TagPrefix="cc1" %>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+	
+	<meta name="description" content="" />
+	<meta name="Author" content="Dorin Grigoras [www.stepofweb.com]" />
+
+	<!-- mobile settings -->
+	<meta name="viewport" content="width=device-width, maximum-scale=1, initial-scale=1, user-scalable=0" />
+	<!--[if IE]><meta http-equiv='X-UA-Compatible' content='IE=edge,chrome=1'><![endif]-->
+
+	<!-- WEB FONTS : use %7C instead of | (pipe) -->
+	<link
+		href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600%7CRaleway:300,400,500,600,700%7CLato:300,400,400italic,600,700"
+		rel="stylesheet" type="text/css" />
+
+	<!-- CORE CSS -->
+	<link href="assets/plugins/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+
+	<!-- THEME CSS -->
+	<link href="assets/css/essentials.css" rel="stylesheet" type="text/css" />
+	<link href="assets/css/layout.css" rel="stylesheet" type="text/css" />
+
+	<link rel="stylesheet" href="css/modal.css" />
+     <!--new script file-->
+    <link href="css/newstyle.css" rel="stylesheet" />
+
+<%--Dev_2 editing css--%>
+<style>
+    div#header {
+    background: #0f70b8 !important;
+}
+    #header.fixed #topNav a.logo > img {
+    height: auto;
+   width: 190px;
+}
+    .logo img {
+    width: 100%;
+    height: auto;
+    margin: 6px;
+}
+#header{
+	z-index:996 !important;
+}
+#topMain>li>a,#topNav a.logo {
+height: auto !important;
+line-height: 41px !important;
+}
+#header ul.nav-second-main {
+    margin-top: 0px;
+    line-height: 2.95;
+    background: #0f70b8 !important;
+}
+.backstretch-item img{
+	/*width:100% !important;
+	height:auto !important;*/
+	top:0!important;
+}
+.nav-main a.check_avaliability.trigger-iframe {
+    /*color: whitesmoke !important;*/
+    /*font-weight: 600 !important;*/
+    /*background: #0f70b8 !important;*/
+}
+nav.nav-main {
+    background: #0f70b8 !important;
+}
+nav.nav-main .nav>li>a:first-child {
+    color: whitesmoke !important;
+    font-weight: 600 !important;
+}
+#header li.search i.fa {
+    color: white;
+}
+/*#header.fixed #topNav a.logo > img {
+    height: 40px;
+}*/
+#header.fixed ul.nav-second-main {
+    margin-top: 0;
+}
+#header #topNav .logo{ display:none;}
+#header.fixed #topNav .logo{ display:block;}
+.newtheme form {
+    margin: 0;
+}
+
+
+@media only screen and (max-width:1199px)
+{
+header#topNav {
+    float: left;
+    width: 100%;
+}
+.container {
+    float: left;
+    width: 100%;
+	max-width: none;
+}
+#topMain > li > a {
+    padding: 0 12px;
+}
+#header.fixed #topNav a.logo > img {
+    width: 140px;
+}
+}
+@media only screen and (max-width: 992px){
+    li.text-welcome.hidden-xs-down {
+    display: none !important;
+}
+    #topNav button.btn-mobile {
+    margin-top: 2px;
+    color: white;
+}
+		#header ul.nav-second-main {
+        margin:  0 !important;
+    }
+        #header {
+    height: 49px !important;
+}
+        li.divider {
+    display: none !important;
+}
+        .newtheme #header #topNav a.logo {
+height: auto !important;
+    line-height: 35px !important;
+}
+        #header ul.nav-second-main li {
+    padding: 0;
+    padding-top: 0;
+    line-height: 3;
+}
+        div#header {
+    height: auto !important;
+}
+        .index {
+    float: left;
+    width: 100%;
+}
+        div#header {
+    float: left;
+    width: 100%;
+}
+        div#topBar {
+    width: 100%;
+    float: left;
+}
+        ul.top-links.list-inline {
+    /*float:left !important*/
+}
+}
+    @media only screen and (max-width: 768px) {
+        #topBar ul.top-links {
+            float:left;
+        }
+    }
+    @media only screen and (max-width:632px) {
+
+           ul.top-links.list-inline {
+            width: 100%;
+}
+    }
+
+    @media only screen and (max-width:575px) {
+        ul.top-links.list-inline {
+            width: auto;
+            float: right !important
+        }
+    }
+      @media only screen and (max-width:400px)
+    {
+          li.ordermobile {
+               display:none !important;
+
+    }
+          li.language{
+              border:none !important;
+          }
+
+     
+}
+
+
+
+</style>
+    
+<%--Dev_2 Editings--%>
+	<style>
+.check_avaliability_in.transition {
+    max-width: 700px;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: #085690;
+
+width:700px;
+    z-index: 1;
+    padding: 15px 0 15px 15px;
+    opacity: 1;
+    display:none;
+color: white;
+-webkit-transition: all 0.5s ease-in-out;
+    font-family: "Helvetica Neue",Helvetica,Arial,sans-serif;
+}
+
+.no_padding {
+    float: left;
+    padding: 1px;
+}
+.check_avaliability_in.transition input[type="submit"] {
+    border-radius: 30px;
+    color: #00a0e4;
+    border: solid 1px #00a0e4;
+    text-transform: uppercase;
+    font-size: 16px;
+padding: 14px 10px;
+cursor:pointer;
+}
+.check_avaliability_in.transition input[type="submit"]:hover {
+    background: #00a0e4 !important;
+    color: #fff;
+}
+
+	</style>
+
+	<script>
+function availablityModel(){
+$('.check_avaliability_in.transition').toggle();
+}
+
+	</script>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+
+    </asp:ContentPlaceHolder>
+</head>
+	
+<body class="smoothscroll enable-animation newtheme">
+ <form runat="server">
+    <!-- Top Bar -->
+<div id="topBar" class="success">
+	<div class="container">
+        <div>
+            	<a class="logo float-left" href="#">				
+				<img src="assets/images/TelericLogoFinal Resize.png" alt="Tlogo" />
+			</a>
+        </div>
+		<!-- right -->
+		<ul class="top-links list-inline float-right">
+			<li class="text-welcome hidden-xs-down">Welcome to Teleric <strong></strong></li>
+			<li class="ordermobile"><a tabindex="-1" href="custompackage.aspx"><i class="fa fa-history"></i> ORDER</a></li>
+
+			<li class="divider"></li>
+			<li class="hidden-xs-down"><a href="Register.aspx">REGISTER</a></li>
+			<li class="hidden-xs-down"><a href="Login.aspx">LOGIN</a></li>
+			<li class="hidden-xs-down"><a href="Support.aspx">SUPPORT</a></li>
+			<li class="hidden-xs-down"><a href="index.aspx">RESIDENTIAL</a></li>
+			<li class="hidden-xs-down"><a href="Business.aspx">BUSINESS</a></li>
+            <li class="hidden-xs-down"><a href="faq.html">FAQ</a></li>
+			<li class="language">
+				<a class="dropdown-toggle no-text-underline" data-toggle="dropdown" href="#"><img class="flag-lang"
+						src="assets/images/us.jpg" width="16" height="11" alt="lang" /> ENGLISH</a>
+				<ul class="dropdown-langs dropdown-menu">
+					<!--<li>
+						<a tabindex="-1" href="#">
+							<img class="flag-lang" src="assets/images/us.Jpg" width="16" height="11" alt="lang" />
+							ENGLISH
+						</a>
+					</li>-->
+					<li class="divider"></li>
+					<li><a tabindex="-1" href="#"><img class="flag-lang" src="assets/images/mx.jpg" width="16" height="11"
+								alt="lang" /> SPANISH</a></li>
+				</ul>
+			</li>
+		</ul>
+		<!-- left -->
+		<ul class="top-links list-inline">
+			<%--<li class="hidden-xs-down"><a href="page-faq-1.html">FAQ</a></li>
+			<li>
+				<a class="dropdown-toggle no-text-underline" data-toggle="dropdown" href="#"><img class="flag-lang"
+						src="assets/images/us.jpg" width="16" height="11" alt="lang" /> ENGLISH</a>
+				<ul class="dropdown-langs dropdown-menu">
+					<!--<li>
+						<a tabindex="-1" href="#">
+							<img class="flag-lang" src="assets/images/us.Jpg" width="16" height="11" alt="lang" />
+							ENGLISH
+						</a>
+					</li>-->
+					<li class="divider"></li>
+					<li><a tabindex="-1" href="#"><img class="flag-lang" src="assets/images/mx.jpg" width="16" height="11"
+								alt="lang" /> SPANISH</a></li>
+				</ul>
+			</li>--%>
+
+		</ul>
+
+	</div>
+</div>
+<!-- /Top Bar -->
+
+
+
+<!-- 
+		AVAILABLE HEADER CLASSES
+
+		Default nav height: 96px
+		.header-md 		= 70px nav height
+		.header-sm 		= 60px nav height
+
+		.b-0 		= remove bottom border (only with transparent use)
+		.sticky			= sticky header
+		.static			= static header
+		.dark			= dark header
+		.bottom			= header on bottom
+				
+		shadow-before-1 = shadow 1 header top
+		shadow-after-1 	= shadow 1 header bottom
+		shadow-before-2 = shadow 2 header top
+		shadow-after-2 	= shadow 2 header bottom
+		shadow-before-3 = shadow 3 header top
+		shadow-after-3 	= shadow 3 header bottom
+
+		.clearfix		= required for mobile menu, do not remove!
+	-->
+<div id="header" class="navbar-toggleable-md sticky clearfix">
+
+	<!-- SEARCH HEADER -->
+	<div class="search-box over-header">
+		<a id="closeSearch" href="#" class="fa fa-remove"></a>
+
+		<form action="#" method="get">
+			<input type="text" class="form-control" placeholder="SEARCH" />
+		</form>
+	</div>
+	<!-- /SEARCH HEADER -->
+	<!-- TOP NAV -->
+	<header id="topNav">
+		<div class="container">
+
+
+			<button class="btn btn-mobile" data-toggle="collapse" data-target=".nav-main-collapse">
+				<i class="fa fa-bars"></i>
+			</button>
+
+
+			<ul class="float-right nav nav-pills nav-second-main">
+
+
+				<li class="search">
+					<a href="javascript:;">
+						<i class="fa fa-search"></i>
+					</a>
+				</li>
+
+
+			</ul>
+
+			<a class="logo float-left" href="#">				
+				<img src="assets/images/TelericLogoFinal Resize.png" alt="Tlogo" />
+			</a>
+
+
+
+			<div class="navbar-collapse collapse float-right nav-main-collapse">
+				<nav class="nav-main">
+					<ul id="topMain" class="nav nav-pills nav-main">
+						<li class="dropdown active">
+							<!-- HOME -->
+							<a href="index.aspx">
+								HOME
+							</a>
+						</li>
+						<li>
+							<a>
+								PRODUCTS
+							</a>
+							<ul class="dropdown-menu">
+								<li class="dropdown">
+									<a href="Internet.aspx">
+										INTERNET
+									</a>
+								</li>
+								<li class="dropdown">
+									<a href="TV/DefaultNew.aspx">
+										TV
+									</a>
+								</li>
+								<li class="dropdown">
+									<a href="TCell/Default.aspx">
+										CELLULAR
+									</a>
+								</li>
+								<li class="dropdown">
+									<a href="Phone/HomePhone.aspx">
+										VoIP PHONE
+									</a>
+								</li>
+								<li class="dropdown">
+									<a href="TVPhone.aspx">
+										TV PHONE
+									</a>
+								</li>
+								<li class="dropdown">
+									<a href="HomeAutomation.aspx">
+										SMART HOME
+									</a>
+								</li>
+							</ul>
+
+						<li class="dropdown active">
+							<!-- HOME -->
+							<a>
+								BUNDLES
+							</a>
+							<ul class="dropdown-menu">
+								<li>
+									<a href="AllDeals.aspx">ALL DEALS</a>
+								</li>
+								<li>
+									<a href="custompackage.aspx">CUSTOM PACKAGE</a>
+								</li>
+							</ul>
+						<li>
+							<!-- HOME -->
+							<a class="" href="TV/DefaultNew.aspx">
+								TV
+							</a>
+						</li>
+						<li>
+							<!-- HOME -->
+							<a class="" href="Phone/HomePhone.aspx">
+								TELEPHONE
+							</a>
+						</li>
+						<li>
+							<!-- HOME -->
+							<a class="" href="IoT/Default.aspx">
+								HOME AUTOMATION
+							</a>
+						</li>
+							<%--<li>
+							<!-- HOME -->
+							<a class="dropdown-toggle check_avaliability">
+								Check Avaliability
+							</a>
+						</li>--%>
+							<li class="dropdown active">
+							<!-- HOME -->
+							<a class=" check_avaliability" onclick="availablityModel();" >
+								CHECK AVAILABILITY
+							</a>
+
+							 <div class="check_avaliability_in transition">
+                            
+  
+                           
+                                <div class="col-sm-5 no_padding">
+                                    <label>Street Address</label>
+                                    <asp:TextBox runat="server" ID="txtAddress" CssClass="form-control" placeholder="Street Address"></asp:TextBox>
+                                      
+                                   <%-- <input class="form-control" placeholder="Street Address" type="text">--%>
+                                </div>
+                                <div class="col-sm-3 no_padding">
+                                    <label>Suite/Apartment</label>
+                                          <asp:TextBox runat="server" ID="txtUnit" CssClass="form-control" placeholder="Apt/Unit/Suite" ></asp:TextBox>
+                                 
+                                  <%--  <input class="form-control" placeholder="Apt/Unit/Suite" type="text">--%>
+                                </div>
+                                <div class="col-sm-2 no_padding">
+                                 
+                                    <label>Zip Code</label>
+                                      <asp:TextBox runat="server" ID="txtZip" CssClass="form-control" placeholder="ZipCode"  ></asp:TextBox>
+                                      
+                                  <%--  <input class="form-control" placeholder="ZipCode" type="text">--%>
+                                </div>
+                                <div class="col-sm-2" style="float:left;
+">
+                                    <label>Avalibility</label>
+                                   <asp:Button ID="btnavaliable" runat="server"  CssClass="form-control" Text="Submit" OnClick="btnavaliable_Click"/>
+                                    <%--  <input class="form-control" value="Submit" type="submit">--%>
+                                    <%----%>
+                                   
+                                </div>
+                        
+                        </div>
+						
+						</li>
+					</ul>
+
+					</li>
+					</li>
+					</ul>
+				</nav>
+			</div>
+
+		</div>
+	</header>
+	<!-- /Top Nav -->
+
+</div>
+
+    <asp:ContentPlaceHolder ID="body" runat="server">
+
+    </asp:ContentPlaceHolder>
+	 <a id="achr" runat="server" href="Available.aspx" class="trigger-iframe"></a>
+     <a id="returnfalse" runat="server" href="InsertInfo.aspx" class="trigger-iframe"></a>
+	  <div id="modal-iframe" class="iziModal"></div>
+    <!-- FOOTER -->
+	<footer id="footer">
+		<div class="container">
+
+			<div class="row">
+
+				<div class="col-md-3">
+					<!-- Footer Logo -->
+					<img class="footer-logo" src="assets/images/TelericLogoFinal Resize.jpg" alt="" />
+
+					<!-- Small Description -->
+					<p>Pioneers in back haul massive data transport.</p>
+
+					<!-- Contact Address -->
+					<address>
+						<ul class="list-unstyled">
+							<li class="footer-sprite address">
+								710 E. Ogden Ave, Suite 220<br>
+								Naperville, IL 60563<br>
+								Phone: 630-382-8601
+
+							<li class="footer-sprite email">
+								<a href="mailto:support@yiteleric.com">support@iteleric.com</a>
+							</li>
+						</ul>
+					</address>
+					<!-- /Contact Address -->
+
+				</div>
+
+				<div class="col-md-2">
+
+					<!-- Links -->
+					<h4 class="letter-spacing-1">EXPLORE </h4>
+					<ul class="footer-links list-unstyled">
+						<li><a href="Index.aspx">Home</a></li>
+						<li><a href="Register.aspx">Sign Up</a></li>
+						<li><a href="Pricing.aspx">Pricing</a></li>
+						<li><a href="custompackage.aspx">Orders</a></li>
+						<li><a href="Support.aspx">Support</a></li>
+						<li><a href="ContactUs.aspx">Contact us</a></li>
+						<li><a href="Residential.aspx">Residential</a></li>
+
+
+					</ul>
+					<!-- /Links -->
+
+				</div>
+
+				<div class="col-md-3">
+
+					<!-- Links -->
+					<h4 class="letter-spacing-1">EXPLORE </h4>
+					<ul class="footer-links list-unstyled">
+						<li><a href="Business.aspx">Business</a></li>
+
+						<li><a href="CommercialManager.aspx">Commercial Manager</a></li>
+						<li><a href="ExpansionPlans.aspx">Expansion Plans</a></li>
+						<li><a href="FranchiseOpportunities.aspx">Franchise Opportunities</a></li>
+						<li><a href="WorkforUs.aspx">Work for Us</a></li>
+						<li><a href="https://iteleric.blogspot.com/">Blog</a></li>
+
+						<li><a href="History.aspx">History</a></li>
+
+					</ul>
+					<!-- /Links -->
+
+				</div>
+
+
+				<div class="col-md-4">
+
+					<!-- Newsletter Form -->
+					<h4 class="letter-spacing-1">KEEP IN TOUCH</h4>
+					<p>Subscribe to Our Newsletter to get Important News &amp; Offers</p>
+
+					<form class="validate" action="php/newsletter.php" method="post" data-success="Subscribed! Thank you!"
+						data-toastr-position="bottom-right">
+						<div class="input-group">
+							<span class="input-group-addon"><i class="fa fa-envelope"></i></span>
+							<input type="email" id="email" name="email" class="form-control " placeholder="Enter your Email"/>
+							<span class="input-group-btn">
+								<button class="btn btn-success" type="submit">Subscribe</button>
+							</span>
+						</div>
+					</form>
+					<!-- /Newsletter Form -->
+
+					<!-- Social Icons -->
+					<div class="mt-20">
+						<a href="#" class="social-icon social-icon-border social-facebook float-left" data-toggle="tooltip"
+							data-placement="top" title="Facebook">
+
+							<i class="icon-facebook"></i>
+							<i class="icon-facebook"></i>
+						</a>
+
+						<a href="#" class="social-icon social-icon-border social-twitter float-left" data-toggle="tooltip"
+							data-placement="top" title="Twitter">
+							<i class="icon-twitter"></i>
+							<i class="icon-twitter"></i>
+						</a>
+
+						<a href="#" class="social-icon social-icon-border social-gplus float-left" data-toggle="tooltip"
+							data-placement="top" title="Google plus">
+							<i class="icon-gplus"></i>
+							<i class="icon-gplus"></i>
+						</a>
+
+						<a href="#" class="social-icon social-icon-border social-linkedin float-left" data-toggle="tooltip"
+							data-placement="top" title="Linkedin">
+							<i class="icon-linkedin"></i>
+							<i class="icon-linkedin"></i>
+						</a>
+
+						<a href="#" class="social-icon social-icon-border social-rss float-left" data-toggle="tooltip"
+							data-placement="top" title="Rss">
+							<i class="icon-rss"></i>
+							<i class="icon-rss"></i>
+						</a>
+
+					</div>
+					<!-- /Social Icons -->
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="copyright">
+			<div class="container">
+				<ul class="float-right m-0 list-inline mobile-block">
+					<li><a href="PrivacyandTerms.aspx">Privacy</a></li>
+					<li><a href="PrivacyandTerms.aspx">&bull; Terms &amp; Conditions</a></li>
+				</ul>
+				&copy; All Rights Reserved, Teleric Corporation
+			</div>
+		</div>
+	</footer>
+	<!-- /FOOTER -->
+
+
+
+	<!-- /wrapper -->
+
+
+	<!-- SCROLL TO TOP -->
+	<a href="#" id="toTop"></a>
+
+
+	<!-- PRELOADER -->
+	<div id="preloader">
+		<div class="inner">
+			<span class="loader"></span>
+		</div>
+	</div><!-- /PRELOADER -->
+
+
+	<!-- JAVASCRIPT FILES -->
+	<script>var plugin_path = 'assets/plugins/';</script>
+	<script src="assets/plugins/jquery/jquery-3.3.1.min.js"></script>
+    <script src="assets/plugins/smoothscroll.js"></script>
+	  <script type="text/javascript" src="js/modal.js"></script>
+
+
+
+	<script src="assets/js/scripts.js"></script>
+
+	        <script>
+                $("#modal-iframe").iziModal({
+                    title: ' ',
+                    subtitle: '',
+                    iconClass: 'fa fa-cog',
+                    transitionIn: 'transitionIn',
+                    transitionOut: 'transitionOut',
+                    headerColor: '#007acc',
+                    width: 920,
+                    iframeHeight: 400,
+                    closeOnEscape: true,
+                    overlayClose: true,
+                    iframe: true
+
+                });
+
+                $(document).on('click', '.trigger-iframe', function (event) {
+                    event.preventDefault();
+                    
+                    //Dev_2 edit 
+                    $('.iziModal-iframe').attr('src', $(this).attr('href'));
+
+                    $("#modal-iframe").fadeIn("slow");
+                    $("#modal-iframe").iziModal('open', event);
+                    $('.iziModal-overlay').fadeIn("slow");
+                });
+
+                //debugger;
+                $(document).on('click', '#modal-iframe div.iziModal-header-buttons a',
+                    function (event) {
+                        //debugger;
+                        $("#modal-iframe").fadeOut("slow");
+                        $('.iziModal-overlay').fadeOut("slow");
+                        //No need this now
+                        $("#modal-iframe").iziModal('close', event);
+                    });
+
+
+        </script>        
+  <script>
+      window.closeModal = function () {
+          $('#modal-iframe').fadeOut('slow');
+          $('.iziModal-overlay').fadeOut("slow");
+          $("#modal-iframe").iziModal('close', event);
+      };
+    </script>
+     	</form>
+</body>
+	
+</html>

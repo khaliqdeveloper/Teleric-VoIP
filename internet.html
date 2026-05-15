@@ -1,0 +1,844 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Real Estate | Smarty Packs</title>
+    <meta name="description" content="" />
+    <meta name="Author" content="Dorin Grigoras [www.stepofweb.com]" />
+
+    <!-- mobile settings -->
+    <meta name="viewport" content="width=device-width, maximum-scale=1, initial-scale=1, user-scalable=0" />
+    <!--[if IE]><meta http-equiv='X-UA-Compatible' content='IE=edge,chrome=1'><![endif]-->
+    <!-- WEB FONTS : use %7C instead of | (pipe) -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600%7CRaleway:300,400,500,600,700%7CLato:300,400,400italic,600,700"
+          rel="stylesheet" type="text/css" />
+
+    <!-- CORE CSS -->
+    <link href="assets/plugins/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+
+    <!-- THEME CSS -->
+    <link href="assets/css/essentials.css" rel="stylesheet" type="text/css" />
+    <link href="assets/css/layout.css" rel="stylesheet" type="text/css" />
+
+
+    <!-- PAGE LEVEL SCRIPTS -->
+    <link href="assets/css/color_scheme/blue.css" rel="stylesheet" type="text/css" />
+    <link href="assets/css/header-1.css" rel="stylesheet" type="text/css" />
+    <link href="assets/css/pack-realestate.css" rel="stylesheet" type="text/css" />
+    <link href="assets/css/custom-forms-v2.css" rel="stylesheet" type="text/css" />
+
+    <!--new script file-->
+    <link href="css/newstyle.css" rel="stylesheet" />
+</head>
+
+<!--
+		AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+	-->
+
+<body class="smoothscroll enable-animation internet">
+
+
+	<!-- FULLSCREEN MAP -->
+	<div id="map-fullscreen">
+		<button><i class="fa fa-remove"></i> </button>
+		<div id="gmap-init"></div>
+	</div><!-- /FULLSCREEN MAP -->
+
+
+	<!-- wrapper -->
+	<div id="wrapper">
+
+		<!-- Top Bar -->
+		<div id="topBar" class="success">
+			<div class="container">
+				<!-- right -->
+				<ul class="top-links list-inline float-right">
+					<li class="text-welcome hidden-xs-down">Welcome to Teleric <strong></strong></li>
+					<li><a tabindex="-1" href="custompackage.aspx"><i class="fa fa-history"></i> ORDER</a></li>
+
+					<li class="divider"></li>
+					<li class="hidden-xs-down"><a href="Register.aspx">REGISTER</a></li>
+					<li class="hidden-xs-down"><a href="Login.aspx">LOGIN</a></li>
+					<li class="hidden-xs-down"><a href="Support.aspx">SUPPORT</a></li>
+					<li class="hidden-xs-down"><a href="index.html">RESIDENTIAL</a></li>
+					<li class="hidden-xs-down"><a href="Business.aspx">BUSINESS</a></li>
+				</ul>
+				<!-- left -->
+				<ul class="top-links list-inline">
+					<li class="hidden-xs-down"><a href="page-faq-1.html">FAQ</a></li>
+					<li>
+						<a class="dropdown-toggle no-text-underline" data-toggle="dropdown" href="#"><img class="flag-lang"
+								src="assets/images/_smarty/flags/us.png" width="16" height="11" alt="lang" /> ENGLISH</a>
+						<ul class="dropdown-langs dropdown-menu">
+							<li>
+								<a tabindex="-1" href="#">
+									<img class="flag-lang" src="assets/images/_smarty/flags/us.png" width="16" height="11" alt="lang" />
+									ENGLISH
+								</a>
+							</li>
+							<li class="divider"></li>
+							<li><a tabindex="-1" href="#"><img class="flag-lang" src="assets/images/_smarty/flags/mx.png" width="16"
+										height="11" alt="lang" /> SPANISH</a></li>
+						</ul>
+					</li>
+
+				</ul>
+
+			</div>
+		</div>
+		<!-- /Top Bar -->
+
+
+
+		<!-- 
+				AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.b-0 		= remove bottom border (only with transparent use)
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+			-->
+		<div id="header" class="navbar-toggleable-md sticky clearfix">
+
+			<!-- SEARCH HEADER -->
+			<div class="search-box over-header">
+				<a id="closeSearch" href="#" class="fa fa-remove"></a>
+
+				<form action="#" method="get">
+					<input type="text" class="form-control" placeholder="SEARCH" />
+				</form>
+			</div>
+			<!-- /SEARCH HEADER -->
+			<!-- TOP NAV -->
+			<header id="topNav">
+				<div class="container">
+
+
+					<button class="btn btn-mobile" data-toggle="collapse" data-target=".nav-main-collapse">
+						<i class="fa fa-bars"></i>
+					</button>
+
+
+					<ul class="float-right nav nav-pills nav-second-main">
+
+
+						<li class="search">
+							<a href="javascript:;">
+								<i class="fa fa-search"></i>
+							</a>
+						</li>
+
+
+					</ul>
+
+					<a class="logo float-left" href="#">
+						<img src="assets/images/TelericLogoFinal Resize.png" alt="Tlogo" />
+					</a>
+
+
+
+					<div class="navbar-collapse collapse float-right nav-main-collapse">
+						<nav class="nav-main">
+							<ul id="topMain" class="nav nav-pills nav-main">
+								<li class="dropdown active">
+									<!-- HOME -->
+									<a href="index.html">
+										HOME
+									</a>
+								</li>
+								<li>
+									<a>
+										PRODUCTS
+									</a>
+									<ul class="dropdown-menu">
+										<li class="dropdown">
+											<a href="Internet.aspx">
+												INTERNET
+											</a>
+										</li>
+										<li class="dropdown">
+											<a href="TV/Default.aspx">
+												TV
+											</a>
+										</li>
+										<li class="dropdown">
+											<a href="TCell/Default.aspx">
+												CELLULAR
+											</a>
+										</li>
+										<li class="dropdown">
+											<a href="Phone/HomePhone.aspx">
+												VoIP PHONE
+											</a>
+										</li>
+										<li class="dropdown">
+											<a href="TVPhone.aspx">
+												TV PHONE
+											</a>
+										</li>
+										<li class="dropdown">
+											<a href="HomeAutomation.aspx">
+												SMART HOME
+											</a>
+										</li>
+									</ul>
+
+								<li class="dropdown active">
+									<!-- HOME -->
+									<a>
+										BUNDLES
+									</a>
+									<ul class="dropdown-menu">
+										<li>
+											<a href="AllDeals.aspx">ALL DEALS</a>
+										</li>
+										<li>
+											<a href="custompackage.aspx">CUSTOM PACKAGE</a>
+										</li>
+									</ul>
+								<li>
+									<!-- HOME -->
+									<a class="dropdown-toggle" href="TV/Default.aspx">
+										TV
+									</a>
+								</li>
+								<li>
+									<!-- HOME -->
+									<a class="dropdown-toggle" href="Phone/HomePhone.aspx">
+										TELEPHONE
+									</a>
+								</li>
+								<li>
+									<!-- HOME -->
+									<a class="dropdown-toggle" href="IoT/Default.aspx">
+										HOME AUTOMATION
+									</a>
+								</li>
+								</li>
+							</ul>
+
+							</li>
+							</li>
+							</ul>
+						</nav>
+					</div>
+
+				</div>
+			</header>
+			<!-- /Top Nav -->
+
+		</div>
+
+		<section>
+			<div class="container">
+                <div class="availability-checker">
+                    <div class="availability-checker-container">
+                        <div class="availability-checker-title">
+                            <span>Your internet.</span> <br/>
+                            <span>For everything.</span>
+                        </div>
+                        <div class="availability-checker-subtitle">
+                            <span>Gig speeds, no data caps, and customer service that’s here to serve.</span>
+                        </div>
+                        <div class="availability-checker-inputs">
+                            <div class="availability-checker-address">
+                                <input type="text" value="" placeholder="Your Stree Address" />
+                            </div>
+                            <div class="availability-checker-unit">
+                                <input type="text" value="" placeholder="Unit #"/>
+                            </div>
+                            <div class="availability-checker-zip">
+                                <input type="text" value="" placeholder="ZIP" />
+                            </div>
+                            <div class="availability-checker-submit">
+                                <input type="submit" value="Check availability" placeholder="Check availability" />
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+				<!--<div class="fullwidthbanner" data-height="600" data-shadow="0" data-navigationStyle="preview2">-->
+					<!--<ul class="hide">-->
+
+						<!-- SLIDE  -->
+
+
+						<!-- SLIDE  -->
+
+						<!-- SLIDE  -->
+						<!--<li data-transition="fade" data-slotamount="7" data-masterspeed="300" data-saveperformance="off"
+							data-title="Slide 3">
+							<img src="assets/images/_smarty/1x1.png" data-lazyload="demo_files/images/wall2.jpg" alt=""
+								data-bgfit="cover" data-bgposition="left top" data-bgrepeat="no-repeat" />
+
+							<div class="tp-caption lfr" data-x="left" data-hoffset="60" data-y="85" data-speed="1500" data-start="500"
+								data-easing="easeOutExpo" data-elementdelay="0.1" data-endelementdelay="0.1" data-endspeed="300"
+								style="z-index: 2;">
+								<img src="assets/images/_smarty/1x1.png" data-lazyload="demo_files/images/ipad.png" alt="" />
+							</div>
+
+							<div class="tp-caption block_black sft" data-x="right" data-hoffset="-70" data-y="137" data-speed="750"
+								data-start="1100" data-easing="easeOutExpo" data-splitin="none" data-splitout="none"
+								data-elementdelay="0.1" data-endelementdelay="0.1" data-endspeed="300"
+								style="z-index: 3; max-width: auto; max-height: auto; white-space: nowrap;">Smarty Template
+							</div>
+
+							<div class="tp-caption block_black sfb" data-x="right" data-hoffset="-70" data-y="176" data-speed="750"
+								data-start="1400" data-easing="easeOutExpo" data-splitin="none" data-splitout="none"
+								data-elementdelay="0.1" data-endelementdelay="0.1" data-endspeed="300"
+								style="z-index: 4; max-width: auto; max-height: auto; white-space: nowrap;">100% Fully Responisve
+							</div>
+
+							<div class="tp-caption block_theme_color sft" data-x="right" data-hoffset="-70" data-y="239"
+								data-speed="750" data-start="1700" data-easing="easeOutExpo" data-splitin="none" data-splitout="none"
+								data-elementdelay="0.1" data-endelementdelay="0.1" data-endspeed="300"
+								style="z-index: 5; max-width: auto; max-height: auto; white-space: nowrap;">With Incredible
+							</div>
+
+							<div class="tp-caption block_theme_color sfb" data-x="right" data-hoffset="-70" data-y="278"
+								data-speed="750" data-start="2000" data-easing="easeOutExpo" data-splitin="none" data-splitout="none"
+								data-elementdelay="0.1" data-endelementdelay="0.1" data-endspeed="300"
+								style="z-index: 6; max-width: auto; max-height: auto; white-space: nowrap;">Additions &amp;
+								Optimizations
+							</div>
+
+							<div class="tp-caption block_black sft" data-x="right" data-hoffset="-70" data-y="340" data-speed="750"
+								data-start="2300" data-easing="easeOutExpo" data-splitin="none" data-splitout="none"
+								data-elementdelay="0.1" data-endelementdelay="0.1" data-endspeed="300"
+								style="z-index: 7; max-width: auto; max-height: auto; white-space: nowrap;">For Your Next Projects
+							</div>
+						</li>-->
+
+						<!-- SLIDE  -->
+
+
+						<!-- SLIDE  -->
+
+
+						<!-- SLIDE -->
+						<!--<li data-transition="fade" data-slotamount="1" data-masterspeed="1000" data-saveperformance="off"
+							data-title="Slide 6">
+
+							<img src="assets/images/_smarty/1x1.png" data-lazyload="demo_files/images/video/back.jpg" alt="video"
+								data-bgposition="center center" data-bgfit="cover" data-bgrepeat="no-repeat">
+
+							<div class="tp-caption tp-fade fadeout fullscreenvideo" data-x="0" data-y="50" data-speed="1000"
+								data-start="1100" data-easing="Power4.easeOut" data-elementdelay="0.01" data-endelementdelay="0.1"
+								data-endspeed="1500" data-endeasing="Power4.easeIn" data-autoplay="true"
+								data-autoplayonlyfirsttime="false" data-nextslideatend="true" data-volume="mute" data-forceCover="1"
+								data-aspectratio="16:9" data-forcerewind="on" style="z-index: 2;">
+
+								<div class="tp-dottedoverlay twoxtwo">
+									
+								</div>
+
+								<video class="" preload="none" style="width:100%;height:100%" poster="demo_files/images/video/back.jpg">
+									<source src="demo_files/images/video/back.webm" type="video/webm" />
+									<source src="demo_files/images/video/back.mp4" type="video/mp4" />
+								</video>
+
+							</div>
+
+							<div class="tp-caption customin ltl tp-resizeme text_white" data-x="center" data-y="155"
+								data-customin="x:0;y:150;z:0;rotationZ:0;scaleX:1;scaleY:1;skewX:0;skewY:0;opacity:0;transformPerspective:200;transformOrigin:50% 0%;"
+								data-speed="800" data-start="1000" data-easing="easeOutQuad" data-splitin="none" data-splitout="none"
+								data-elementdelay="0.01" data-endelementdelay="0.1" data-endspeed="1000" data-endeasing="Power4.easeIn"
+								style="z-index: 3;">
+								<span class="fw-300">DEVELOPMENT / MARKETING / DESIGN / PHOTO</span>
+							</div>
+						</li>-->
+
+					<!--</ul>-->
+
+					<!--<div class="tp-bannertimer">
+				
+					</div>-->
+				<!--</div>-->
+			</div>
+
+		</section>
+
+		<section class="section-sm">
+			<div class="container">
+				<div class="row property-item-list">
+
+					<div class="col-12 col-md-4">
+
+						<div class="property-item property-item-box ">
+
+							<a>
+								<img class="img-fluid" src="assets/images/Nomatch1200X800.png" alt="">
+							</a>
+							<hr /><!-- mobile and boxed separator -->
+
+
+							<!-- DETAILED LOCATION -->
+							<h3 class="text-center"><strong>
+									Hard &amp; Harder to match speed.
+								</strong>
+							</h3>
+							<hr /><!-- mobile and boxed separator -->
+							<p class="text-center">Gigabits up and <br>
+
+								Gigabits down <br>Equal speed</p>
+							<!-- BUTTONS -->
+							<div class="property-item-btn">
+								<a href="custompackage.aspx">VIEW OFFER</a>
+
+							</div>
+
+						</div>
+
+					</div>
+
+					<div class="col-12 col-md-4">
+
+						<div class="property-item property-item-box">
+
+							<a>
+								<img class="img-fluid" src="assets/images/Reliable.png" alt="">
+							</a>
+							<hr>
+
+
+							<!-- SMALL DESCRIPTION -->
+
+
+
+
+							<!-- DETAILED LOCATION -->
+							<h3 class="text-center"><strong>
+									Reliable &amp; always solid reliability.
+								</strong>
+							</h3>
+							<hr /><!-- mobile and boxed separator -->
+							<p class="text-center">From our fiber network <br>
+
+								Through WiFi <br>Throughout your home</p>
+							<!-- BUTTONS -->
+							<div class="property-item-btn">
+								<a href="custompackage.aspx">VIEW OFFER</a>
+
+							</div>
+
+						</div>
+
+					</div>
+
+
+
+					<div class="col-12 col-md-4">
+
+						<div class="property-item property-item-box">
+
+							<a>
+								<img class="img-fluid" src="assets/images/Reliable.png" alt="">
+							</a>
+							<hr>
+
+
+							<!-- SMALL DESCRIPTION -->
+
+
+
+
+							<!-- DETAILED LOCATION -->
+							<h3 class="text-center"><strong>
+									Reliable &amp; always solid reliability.
+								</strong>
+							</h3>
+							<hr /><!-- mobile and boxed separator -->
+							<p class="text-center">From our fiber network <br>
+
+								Through WiFi <br>Throughout your home</p>
+							<!-- BUTTONS -->
+							<div class="property-item-btn">
+								<a href="custompackage.aspx">VIEW OFFER</a>
+
+							</div>
+
+						</div>
+
+					</div>
+
+
+
+					<div class="col-12 col-md-4">
+
+						<div class="property-item property-item-box">
+
+							<a>
+								<img class="img-fluid" src="assets/images/Reliable.png" alt="">
+							</a>
+							<hr>
+
+
+							<!-- SMALL DESCRIPTION -->
+
+
+
+
+							<!-- DETAILED LOCATION -->
+							<h3 class="text-center"><strong>
+									Reliable &amp; always solid reliability.
+								</strong>
+							</h3>
+							<hr /><!-- mobile and boxed separator -->
+							<p class="text-center">From our fiber network <br>
+
+								Through WiFi <br>Throughout your home</p>
+							<!-- BUTTONS -->
+							<div class="property-item-btn">
+								<a href="custompackage.aspx">VIEW OFFER</a>
+
+							</div>
+
+						</div>
+
+					</div>
+
+
+
+					<div class="col-12 col-md-4">
+
+						<div class="property-item property-item-box">
+
+							<a>
+								<img class="img-fluid" src="assets/images/Reliable.png" alt="">
+							</a>
+							<hr>
+
+
+							<!-- SMALL DESCRIPTION -->
+
+
+
+
+							<!-- DETAILED LOCATION -->
+							<h3 class="text-center"><strong>
+									Reliable &amp; always solid reliability.
+								</strong>
+							</h3>
+							<hr /><!-- mobile and boxed separator -->
+							<p class="text-center">From our fiber network <br>
+
+								Through WiFi <br>Throughout your home</p>
+							<!-- BUTTONS -->
+							<div class="property-item-btn">
+								<a href="custompackage.aspx">VIEW OFFER</a>
+
+							</div>
+
+						</div>
+
+					</div>
+
+
+					<div class="col-12 col-md-4">
+
+						<div class="property-item property-item-box">
+
+							<a>
+								<img class="img-fluid" src="assets/images/Reliable.png" alt="">
+							</a>
+							<hr>
+
+
+							<!-- SMALL DESCRIPTION -->
+
+
+
+
+							<!-- DETAILED LOCATION -->
+							<h3 class="text-center"><strong>
+									Reliable &amp; always solid reliability.
+								</strong>
+							</h3>
+							<hr /><!-- mobile and boxed separator -->
+							<p class="text-center">From our fiber network <br>
+
+								Through WiFi <br>Throughout your home</p>
+							<!-- BUTTONS -->
+							<div class="property-item-btn">
+								<a href="custompackage.aspx">VIEW OFFER</a>
+
+							</div>
+
+						</div>
+
+					</div>
+
+				</div>
+			</div>
+		</section>
+
+		<div class="alert alert-default bordered-bottom text-center m-6">
+			<div class="container">
+
+				<h1 class="text-center">WHAT CAN YOU DO WITHE GIGABIT INTERNET SPEED?</h>
+					<h3 class="text-center text-green"><strong>A WHOLE LOT OF WORK AND FUN!</strong></h3>
+
+
+					<form class="mt-30 wow fadeIn" method="post" action="#">
+						<input required class="form-control text-center p-15 fs-20" type="email" name="email"
+							placeholder="TYPE YOUR EMAIL" />
+						<button class="btn btn-lg btn-block p-20 fs-16 bg-black text-white mt-10" type="submit">YES! SUBSCRIBE
+							ME!</button>
+					</form>
+
+			</div>
+		</div>
+
+
+		<section id="services" class="services">
+			<div class="container">
+				<div class="row homev1-services">
+					<div class="col-xs-12 col-sm-6 col-md-6 col-lg-6 responsive-col1-change">
+						<div class="services-text text-justify">
+							<h3 class="sub-heading">KEEPING EVERYONE CONNECTED</h3>
+							<hr class="hr-bg bg2 hidden-xs">
+
+							<p class="text-justify">Everyone can do their own internet stuff without buffering or slowing down,
+								meaning video chatting, playing video games, studying online, working out, and all simaltenously.</p>
+
+							<h4 class="sub-heading">MAKEING WFH PAINLESS</h4>
+							<P class="text-justify">With gigabit uploads, and downloadsyou will never be late for meeting or work
+								getting intrrupted.</p>
+
+							<h4 class="sub-heading">STAY IN TOUCH</h4>
+							<P class="text-justify">Real life like video conferencing without interruption or freezing is happening,
+								where you can enjoy love ones.
+							</p>
+						</div>
+					</div>
+					<div class="col-xs-12 col-sm-6 col-md-6 col-lg-6 text-right service-mediaquery"><br><br><br>
+
+						<img class="img-responsive " src="assets/images/Girlonlaptop700X400.jpg" alt="GLT" />
+					</div>
+
+				</div>
+				<br>
+				<div class="row homev1-services">
+					<div class="col-xs-12 col-sm-6 col-md-6 col-lg-6 service-mediaquery"><br>
+						<img class="img-responsive " src="assets/images/4ktv.jpg" alt="TV" />
+					</div>
+					<div class="col-xs-12 col-sm-6 col-md-6 col-lg-6 responsive-col1-change">
+						<div class="services-text  text-justify"><br>
+							<h2 class="sub-heading">CONNECT YOUR HOME</h2>
+							<hr class="hr-bg bg2 stock-bg2 hidden-xs">
+							<P class="TEXT-JUSTIFY">You’ve got a smart doorbell, a smart fridge, two smart TVs, some tablets, cameras,
+								monitors, a smart bike, a smart thermometer, smart security devices, a voice-activated light system
+								(very cool), and then some. And when you’ve got a gig, you’ve got plenty of internet.</p>
+						</div>
+					</div>
+				</div>
+				<div class="row homev1-services">
+					<div class="col-xs-12 col-sm-6 col-md-6 col-lg-6 responsive-col1-change">
+						<div class="services-text text-justify"><br><br>
+							<h2 class="sub-heading">KEEPING EVERYONE ONLINE</h2>
+							<hr class="hr-bg bg2 hidden-xs">
+
+							<p class="text-justify">Let everyone do their own internet thing without interruptions. That means
+								non-stop streaming, learning
+								online, working out, gaming, and video chatting—all at the same time.</p>
+						</div>
+					</div>
+					<div class="col-xs-12 col-sm-6 col-md-6 col-lg-6 text-right service-mediaquery"><br><br>
+						<img class="img-responsive " src="assets/images/Girlonlaptop700X400.jpg" alt="GLT" />
+					</div>
+				</div>
+				<br>
+			</div>
+	</div>
+	</section>
+	<!-- FOOTER -->
+	<footer id="footer">
+		<div class="container">
+
+			<div class="row">
+
+				<div class="col-md-3">
+					<!-- Footer Logo -->
+					<img class="footer-logo" src="assets/images/TelericLogoFinal Resize.jpg" alt="" />
+
+					<!-- Small Description -->
+					<p>Pioneers in back haul massive data transport.</p>
+
+					<!-- Contact Address -->
+					<address>
+						<ul class="list-unstyled">
+							<li class="footer-sprite address">
+								710 E. Ogden Ave, Suite 220<br>
+								Naperville, IL 60563<br>
+								Phone: 630-382-8601
+
+							<li class="footer-sprite email">
+								<a href="mailto:support@yiteleric.com">support@iteleric.com</a>
+							</li>
+						</ul>
+					</address>
+					<!-- /Contact Address -->
+
+				</div>
+
+				<div class="col-md-2">
+
+					<!-- Links -->
+					<h4 class="letter-spacing-1">EXPLORE </h4>
+					<ul class="footer-links list-unstyled">
+						<li><a href="Index.html">Home</a></li>
+						<li><a href="Register.aspx">Sign Up</a></li>
+						<li><a href="Pricing.aspx">Pricing</a></li>
+						<li><a href="custompackage.aspx">Orders</a></li>
+						<li><a href="Support.aspx">Support</a></li>
+						<li><a href="ContactUs.aspx">Contact us</a></li>
+						<li><a href="Residential.aspx">Residential</a></li>
+
+
+					</ul>
+					<!-- /Links -->
+
+				</div>
+
+				<div class="col-md-3">
+
+					<!-- Links -->
+					<h4 class="letter-spacing-1">EXPLORE </h4>
+					<ul class="footer-links list-unstyled">
+						<li><a href="Business.aspx">Business</a></li>
+
+						<li><a href="CommercialManager.aspx">Commercial Manager</a></li>
+						<li><a href="ExpansionPlans.aspx">Expansion Plans</a></li>
+						<li><a href="FranchiseOpportunities.aspx">Franchise Opportunities</a></li>
+						<li><a href="WorkforUs.aspx">Work for Us</a></li>
+						<li><a href="https://iteleric.blogspot.com/">Blog</a></li>
+
+						<li><a href="History.aspx">History</a></li>
+
+					</ul>
+					<!-- /Links -->
+
+				</div>
+
+
+				<div class="col-md-4">
+
+					<!-- Newsletter Form -->
+					<h4 class="letter-spacing-1">KEEP IN TOUCH</h4>
+					<p>Subscribe to Our Newsletter to get Important News &amp; Offers</p>
+
+					<form class="validate" action="php/newsletter.php" method="post" data-success="Subscribed! Thank you!"
+						data-toastr-position="bottom-right">
+						<div class="input-group">
+							<span class="input-group-addon"><i class="fa fa-envelope"></i></span>
+							<input type="email" id="email" name="email" class="form-control required" placeholder="Enter your Email">
+							<span class="input-group-btn">
+								<button class="btn btn-success" type="submit">Subscribe</button>
+							</span>
+						</div>
+					</form>
+					<!-- /Newsletter Form -->
+
+					<!-- Social Icons -->
+					<div class="mt-20">
+						<a href="#" class="social-icon social-icon-border social-facebook float-left" data-toggle="tooltip"
+							data-placement="top" title="Facebook">
+
+							<i class="icon-facebook"></i>
+							<i class="icon-facebook"></i>
+						</a>
+
+						<a href="#" class="social-icon social-icon-border social-twitter float-left" data-toggle="tooltip"
+							data-placement="top" title="Twitter">
+							<i class="icon-twitter"></i>
+							<i class="icon-twitter"></i>
+						</a>
+
+						<a href="#" class="social-icon social-icon-border social-gplus float-left" data-toggle="tooltip"
+							data-placement="top" title="Google plus">
+							<i class="icon-gplus"></i>
+							<i class="icon-gplus"></i>
+						</a>
+
+						<a href="#" class="social-icon social-icon-border social-linkedin float-left" data-toggle="tooltip"
+							data-placement="top" title="Linkedin">
+							<i class="icon-linkedin"></i>
+							<i class="icon-linkedin"></i>
+						</a>
+
+						<a href="#" class="social-icon social-icon-border social-rss float-left" data-toggle="tooltip"
+							data-placement="top" title="Rss">
+							<i class="icon-rss"></i>
+							<i class="icon-rss"></i>
+						</a>
+
+					</div>
+					<!-- /Social Icons -->
+
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="copyright">
+			<div class="container">
+				<ul class="float-right m-0 list-inline mobile-block">
+					<li><a href="PrivacyandTerms.aspx">Privacy
+					<li>&bull;</li> Terms &amp; Conditions</a></li>
+				</ul>
+				&copy; All Rights Reserved, Teleric Corporation
+			</div>
+		</div>
+	</footer>
+	<!-- /FOOTER -->
+
+
+	</div>
+	<!-- /wrapper -->
+
+
+	<!-- SCROLL TO TOP -->
+	<a href="#" id="toTop"></a>
+
+
+	<!-- PRELOADER -->
+	<div id="preloader">
+		<div class="inner">
+			<span class="loader"></span>
+		</div>
+	</div><!-- /PRELOADER -->
+
+
+	<!-- JAVASCRIPT FILES -->
+	<script>var plugin_path = 'assets/plugins/';</script>
+	<script src="assets/plugins/jquery/jquery-3.3.1.min.js"></script>
+
+	<script src="assets/js/scripts.js"></script>
+
+
+	<!-- PAGE LEVEL SCRIPT -->
+	<script async src="assets/js/view/pack_realestate.js"></script>
+
+</body>
+
+</html>

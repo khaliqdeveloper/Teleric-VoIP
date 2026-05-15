@@ -1,0 +1,1185 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>.:: teleric ::.</title>
+
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/formValidation.min.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/webfont.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.min.css">
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dummy-cls">
+    <div class="grid_sys hidden" style="background-image:url('#'); position:fixed; left:0;right:0;top:0;bottom:0; width:100%;z-index:9999999999999999999999999999999;min-height:1024px; background-position:center center;"></div>
+    <div class="loader">
+        <div class="loader-brand">
+
+            <svg viewBox="0 0 600 300">
+                <!-- Symbol-->
+                <symbol id="s-text">
+                    <text text-anchor="middle" x="50%" y="50%" dy=".35em">
+                        <tspan class="bold">TELERIC</tspan>
+                    </text>
+                </symbol>
+                <!-- Duplicate symbols-->
+                <use class="text" xlink:href="#s-text"></use>
+                <use class="text" xlink:href="#s-text"></use>
+                <use class="text" xlink:href="#s-text"></use>
+                <use class="text" xlink:href="#s-text"></use>
+                <use class="text" xlink:href="#s-text"></use>
+            </svg>
+
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="login_pop">
+        <div class="modal fade" id="myModal" role="dialog">
+            <div class="modal-dialog">
+                <!-- Modal content-->
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <button type="button" class="close" data-dismiss="modal">&times;</button>
+                        <img src="images/logo/iteleric.png" class="img-responsive" alt="logo">
+                    </div>
+                    <div class="modal-body">
+                        <div class="login_sec">
+                            <h3>Login to Iteleric</h3>
+                            <form>
+                                <div class="form-group">
+                                    <input type="text" placeholder="Username or Email" class="form-control">
+                                </div>
+                                <div class="form-group">
+                                    <input type="password" placeholder="password" class="form-control">
+                                </div>
+                                <div class="form-group">
+                                    <input type="submit" value="Login" class="form-control">
+                                </div>
+                                <div class="form-group">
+                                    <a href="#" class="go_password">Forgot Your Password?</a>
+                                    <p>Don't have any account? <a href="register.html">Sign Up</a> </p>
+                                </div>
+                            </form>
+                        </div>
+
+
+                        <div class="forgot_sec">
+                            <h3>Forgot your Password</h3>
+                            <form>
+                                <div class="form-group">
+                                    <input type="text" placeholder="Username or Email" class="form-control">
+                                </div>
+
+                                <div class="form-group">
+                                    <input type="submit" value="SUBMIT" class="form-control">
+                                </div>
+                                <div class="form-group">
+
+                                    <p>Back to login? <a href="#" class="back_login">Sign Up</a> </p>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--login Model-->
+    <!-- Register Modal -->
+    <!--<div class="login_pop">
+      <div class="modal fade" id="register" role="dialog">
+        <div class="modal-dialog">
+             Modal content
+          <div class="modal-content">
+            <div class="modal-header">
+              <button type="button" class="close" data-dismiss="modal">&times;</button>
+              <img src="images/logo/iteleric.png" class="img-responsive" alt="logo">
+            </div>
+            <div class="modal-body">
+                <h3>Register to Iteleric</h3>
+                 <form>
+                    <div class="form-group">
+                        <input type="text" placeholder="Username" class="form-control">
+                     </div>
+                     <div class="form-group">
+                        <input type="text" placeholder="Email" class="form-control">
+                     </div>
+                     <div class="form-group">
+                        <input type="text" placeholder="Mobile Number" class="form-control">
+                     </div>
+                     <div class="form-group">
+                        <input type="submit" value="Submit" class="form-control">
+                     </div>
+                    <div class="form-group">
+                        <p>Already have any account? <a href="#" class="signin">Sign In</a> </p>
+                     </div>
+                </form>
+                </div>
+            </div>
+          </div>
+         </div>
+    </div>-->
+    <!--login Model-->
+
+    <header class="header">
+
+        <div class="top-container">
+            <div class="header_top">
+                <div class="container">
+                    <ul class="pull-right">
+                        <li><p class="">Call Us: 630-382-8601</p></li>
+                        <li>
+                            <a href="#" class="search-icon"><i class="ficon dripicons-search"></i></a>
+
+                        </li>
+                        <div class="search_open_box">
+                            <input type="text" placeholder="Search">
+                            <button>Go</button>
+                        </div>
+                    </ul>
+
+                </div>
+
+            </div>
+            <div class="navbar-primary affixnav" data-spy="affix" data-offset-top="100">
+                <div class="container">
+                    <div class="navbar-header">
+                        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse">
+                            <span class="sr-only">Toggle navigation</span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                        </button>
+                        <div class="logo-image">
+                            <a href="#" class="brand js-target-scroll">
+                                <img src="images/logo/logo_white.png" alt="logo-image" class="logo-normal" /> <span><span class="bold"></span><span class="bold"></span></span>
+                                <!-- <img src="images/logo-hover.png" alt="logo-image" class="logo-hover" />-->
+                            </a>
+
+                            <a href="#" class="brand js-target-scroll logo2">
+
+                                <img src="images/logo/logo_black.png" alt="logo-image" class="logo-hover" />
+                                <span><span class="bold">TELERIC</span><span class="bold"></span></span>
+                            </a>
+                        </div>
+                    </div>
+
+
+
+
+
+                    <!--login Model-->
+                    <div class="collapse navbar-collapse" id="navbar-collapse">
+
+                        <ul class="nav navbar-nav navbar-right underline">
+                            <li class="active dropdown">
+                                <a href="#" class="js-target-scroll">Order</a>
+                            </li>
+                            <li>
+                                <a href="#" class="js-target-scroll" data-toggle="modal" data-target="#myModal">Sign In</a>
+                            </li>
+
+                            <li><a href="#" class="js-target-scroll">Support</a></li>
+                            <li><a href="#" class="js-target-scroll">Business</a></li>
+
+
+                            <!--<li class="dropdown">
+                                <a href="#" class="js-target-scroll dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Deployment Plans <span class="caret"></span></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="#">Naperville</a></li>
+                                    <li><a href="#">Oakbrook</a></li>
+                                    <li><a href="#">Warrenville</a></li>
+
+                                </ul>
+                            </li>-->
+                            <!--<li><a href="#" class="js-target-scroll"></a></li>-->
+                            <!--<li>
+                                <a href="#" class="js-target-scroll">CONTACT US</a>
+                            </li>-->
+                            <!--<li class="search-icon">
+                                <a href="contact.html" class="js-target-scroll hidden-md hidden-sm hidden-xs"><i class="ficon dripicons-search"></i></a>
+                            </li>-->
+                        </ul>
+                        <ul class="nav navbar-nav navbar-right underline menu_2">
+                            <li class="dropdown">
+                                <a href="#" class="js-target-scroll dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Products <span class="caret"></span></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="#">Internet</a></li>
+                                    <li><a href="#">TV</a></li>
+                                    <li><a href="#">Phone</a></li>
+                                    <li><a href="#">TV Phone</a></li>
+                                    <li><a href="#">Home Automation</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="dropdown">
+                                <a href="#" class="js-target-scroll dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Bundles <span class="caret"></span></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="#">All Deals</a></li>
+                                    <li><a href="#">Triple Plan</a></li>
+                                    <li><a href="#">Double Plan</a></li>
+                                    <li><a href="#">Latino Package</a></li>
+                                </ul>
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="js-target-scroll dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Technology <span class="caret"></span></a>
+                                <!--<ul class="dropdown-menu">
+                                    <li><a href="#">My Account</a></li>
+                                    <li><a href="#">Add Services</a></li>
+                                    <li><a href="#">Move Services</a></li>
+                                   <li><a href="#">Our Guarantee</a></li>
+                                </ul>-->
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="js-target-scroll dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Accounts <span class="caret"></span></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="#">My Account</a></li>
+                                    <li><a href="#">Add Services</a></li>
+                                    <li><a href="#">Move Services</a></li>
+                                    <li><a href="#">Our Guarantee</a></li>
+                                </ul>
+                            </li>
+                            <a href="javascript:void(0)" class="check_avaliability">Check Avaliability</a>
+                        </ul>
+                        <div class="check_avaliability_in transition">
+                            <form>
+                                <div class="col-sm-5 no_padding">
+                                    <label>Street Address</label>
+                                    <input class="form-control" placeholder="Street Address" type="text">
+                                </div>
+                                <div class="col-sm-3 no_padding">
+                                    <label>Suite/Apartment</label>
+                                    <input class="form-control" placeholder="Apt/Unit/Suite" type="text">
+                                </div>
+                                <div class="col-sm-2 no_padding">
+                                    <label>Zip Code</label>
+                                    <input class="form-control" placeholder="ZipCode" type="text">
+                                </div>
+                                <div class="col-sm-2">
+                                    <label>Avalibility</label>
+                                    <input class="form-control" value="Submit" type="submit">
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="content">
+        <!-- banner starts -->
+        <section id="slider" class="slider">
+            <div class="item">
+                <div class="image-caption hidden-xs">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-sm-12 col-md-6 col-lg-6">
+                                <h6 class="slider-sub-heading " style="color:#fff;">WELCOME TO</h6>
+                                <h1 class="slider-heading ">TELERIC</h1>
+                                <hr>
+                                <p class="boss-slider-info wow fadeInUp">Teleric has been pioneering in desigining and delivering immersive Internet Experience. 
+                                Teleric has stream lined entire Internet Eco-system from bandwidth generation to bandwidth delivery
+                                . Teleric has offers 1Gb to 100 Gb internet speed.</p>
+                                <a href="#" class="btn btn-primary wow fadeInDown">GET STARTED</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <img class="img-responsive" src="images/banner-2.jpg" alt="banner-1">
+            </div>
+            <div class="item">
+                <div class="image-caption hidden-xs">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-sm-12 col-md-6 col-lg-6">
+                                <h6 class="slider-sub-heading fadeInUp wow" data-wow-duration="1s" style="color:#fff;">WELCOME TO</h6>
+                                <h1 class="slider-heading fadeInRight wow" data-wow-duration="1s">TELERIC</h1>
+                                <hr>
+                                <p class="boss-slider-info fadeInDown wow" data-wow-duration="1s">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s</p>
+                                <a href="#" class="btn btn-primary">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <img class="img-responsive" src="images/banner-1.jpg" alt="banner-2">
+            </div>
+
+        </section>
+        <!--<section class="avalibility">
+            <div class="container">
+                <div class="row">
+                        <form>
+                            <div class="col-sm-5 no_padding">
+                                <label>Street Address</label>
+                            <input class="form-control" placeholder="Street Address" type="text">
+                        </div>
+                        <div class="col-sm-3 no_padding">
+                            <label>Apt/Unit/Suite</label>
+                            <input class="form-control" placeholder="Apt/Unit/Suite" type="text">
+                        </div>
+                        <div class="col-sm-2 no_padding">
+                            <label>ZipCode</label>
+                            <input class="form-control" placeholder="ZipCode" type="text">
+                        </div>
+                        <div class="col-sm-2">
+                            <label>Avalibility</label>
+                            <input class="form-control" value="Submit" type="submit">
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>-->
+        <!-- banner ends -->
+        <main class="main">
+            <style>
+                .speed img {
+                    margin: 0 auto;
+                }
+
+                .speed h1 {
+                    letter-spacing: 0 !important;
+                }
+
+                .about_what_we_do.about_what_we_do_border .what_we_do_points .speed .creative_design {
+                    padding: 20px 20px 20px;
+                }
+
+                .pad_btm0 {
+                    padding-bottom: 0 !important;
+                }
+            </style>
+            <section id="about_what_we_do" class="about_what_we_do about_what_we_do_border pad_btm0">
+                <div class="container">
+                    <div class="what_we_do_points">
+                        <div class="row">
+                            <div class="col-xs-12 col-sm-offset-1 col-sm-10 col-md-offset-2 col-md-8 col-lg-offset-3 col-lg-6 text-center">
+                                <div class="plan-text wow fadeInUp">
+                                    <h6>TELERIC</h6>
+                                    <h1>The Future of internet and tv at your finger tips</h1>
+                                    <hr class="hr-bg bg3">
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row speed">
+                            <div class="col-xs-12 col-sm-6 col-md-5 col-lg-5 col-md-offset-1 fadeInLeft wow" data-wow-duration="1s" style="visibility: visible; animation-duration: 1s; animation-name: fadeInLeft;">
+                                <div class="creative_design text-center">
+                                    <a href="#"><i class="dripicons-media-play"></i></a>
+                                    <h1 class="services-heading">The need for speed in the blink of eye</h1>
+                                    <hr class="home2-hr">
+                                    <div class="clearfix"></div>
+                                    <iframe width="80%" height="180" src="https://www.youtube.com/embed/05TA9jNnCdU" frameborder="0" allowfullscreen></iframe>
+                                    <p>Unlimited, Uniterrupted, High Speed Internet </p>
+                                </div>
+                            </div>
+                            <div class="col-xs-12 col-sm-6 col-md-5 col-lg-5 fadeInUp wow" data-wow-duration="1s" style="visibility: visible; animation-duration: 1s; animation-name: fadeInUp;">
+                                <div class="creative_design text-center">
+                                    <a href="#"><i class="dripicons-music"></i></a>
+                                    <h1 class="services-heading">TV likes you've never experienced before.</h1>
+                                    <hr class="home2-hr">
+                                    <img class="img-responsive " src="images/attachments/5.png" alt="ewbdesign-image" width="230">
+                                    <p>Watch Thousands of TV Shows and movies on demand from the comfact of your home </p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- our-history starts -->
+            <!--<section id="our-history startchange" class="our-history">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xs-12 col-sm-6 col-md-6 col-lg-6">
+                            <div class="history-image">
+                                <img class="img-responsive wow bounceInLeft" src="images/attachments/1.jpg" alt="history-image" />
+                            </div>
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-6 col-lg-6">
+                            <div class="history-text ">
+                                <h6>WELCOME TO ITELERIC</h6>
+                                <h1>HISTORY</h1>
+                                <hr class="hr-bg">
+                                <p><span>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s</span></p>
+                                <a href="#" class="btn btn-primary">READ MORE</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>-->
+            <!-- counters starts -->
+            <!--<section id="counters" class="counters">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xs-12 col-sm-6 col-md-6 col-lg-3 text-center">
+                            <i class="icon dripicons-lightbulb fadeInDown wow" data-wow-duration="1s"></i>
+                            <div class="count-details">
+                                <span class="count-number">213</span>
+                                <span class="count-name fadeInDown wow" data-wow-duration="1s">Aswome ideas</span>
+                            </div>
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-6 col-lg-3 text-center">
+                            <i class="icon dripicons-code fadeInDown wow" data-wow-duration="1s"></i>
+                            <div class="count-details">
+                                <span class="count-number">3308</span>
+                                <span class="count-name fadeInDown wow" data-wow-duration="1s">Lines of codes</span>
+                            </div>
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-6 col-lg-3 text-center">
+                            <i class="icon dripicons-card fadeInDown wow" data-wow-duration="1s"></i>
+                            <div class="count-details">
+                                <span class="count-number">196</span>
+                                <span class="count-name fadeInDown wow" data-wow-duration="1s">Web design Completed</span>
+                            </div>
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-6 col-lg-3 text-center">
+                            <i class="icon dripicons-thumbs-up fadeInDown wow" data-wow-duration="1s"></i>
+                            <div class="count-details">
+                                <span class="count-number">698</span>
+                                <span class="count-name fadeInDown wow" data-wow-duration="1s">Happy Clients</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>-->
+            <!-- services starts -->
+            <section id="services" class="services">
+                <div class="container">
+                    <div class="row homev1-services">
+                        <div class="col-xs-12 col-sm-6 col-md-6 col-lg-6 responsive-col1-change">
+                            <div class="services-text text-right">
+                                <h6 class="sub-heading">TELERIC</h6>
+                                <hr class="hr-bg bg2 hidden-xs">
+                                <h1 class="services-heading"> HYPER FAST INTERNET</h1>
+                                <p>Eleric Fiber starts with a connection that's starts at 1,000 megabits per second. Instant downloads, And endless possibilities. Teleric offers PORT TO PORT CONNECTIVITY for every internet connection!! The only ISP to Do So!!</p>
+                                <p>Negligible buffering and latency,</p>
+                                <p>HD video chatting, play your favorite online games flawlessly.</p>
+                            </div>
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-6 col-lg-6 text-right service-mediaquery">
+                            <img class="img-responsive " src="images/attachments/2.jpg" alt="ewbdesign-image" />
+                        </div>
+                    </div>
+                    <div class="row homev1-services">
+                        <div class="col-xs-12 col-sm-6 col-md-6 col-lg-6 service-mediaquery">
+                            <img class="img-responsive " src="images/attachments/3.jpg" alt="ewbdesign-image" />
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-6 col-lg-6 responsive-col1-change">
+                            <div class="services-text  text-left">
+                                <h6 class="sub-heading">TELERIC</h6>
+                                <hr class="hr-bg bg2 stock-bg2 hidden-xs">
+                                <h1 class="services-heading">TV LIKE NO OTHER</h1>
+                                <p>Watch 1000+ channels and tens of thousands of shows and movies on demand in your home</p>
+                                <h1 class="services-heading">Over a Separate FIBER</h1>
+                                <p>We are the first ISP that brings all TV channels on fiber optic cable to every home!!</p>
+                                <p>Our RF optical node technology can bring crystal clear 16K TV for ecstatic TV experience</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row homev1-services">
+                        <div class="col-xs-12 col-sm-6 col-md-6 col-lg-6 responsive-col1-change">
+                            <div class="services-text text-right">
+                                <h6 class="sub-heading">TELERIC</h6>
+                                <hr class="hr-bg bg2 hidden-xs">
+                                <h1 class="services-heading">TV PHONE, Click Click Talk!!</h1>
+                                <p>This is a built in feature, You can Video Conference by using your TV, Video conference more and drive less to reduce CARBON FOOTPRINT</p>
+
+                                <h1 class="services-heading">Over a Separate FIBER</h1>
+                                <p>We are the first ISP that brings all TV channels on fiber optic cable to every home!!</p>
+                                <p>Our video board technology and video codec are capable of processing 1200 frames(images) per second that enables crystal clear 16K TV for estatic TV experience</p>
+                            </div>
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-6 col-lg-6 text-right service-mediaquery">
+                            <img class="img-responsive " src="images/attachments/5.png" alt="ewbdesign-image" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- promo-box starts -->
+            <!--<section id="promo-box" class="promo-box">
+                <div class="layer">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+                                <div class="creative-text text-center fadeInUp wow" data-wow-duration="1s">
+                                    <h6 class="creative-sub-heading">ITELERIC</h6>
+                                    <h1 class="slider-heading creative-head">Support At your Service</h1>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-xs-12 col-sm-6 col-md-6 col-lg-6 text-right creative-media-btn">
+                                <a href="#" class="btn btn-primary fadeInDown wow" data-wow-duration="2s">CONTACT US</a>
+                            </div>
+                            <div class="col-xs-12 col-sm-6 col-md-6 col-lg-6 text-left creative-media-btn">
+                                <a href="#" class="btn btn-default fadeInDown wow" data-wow-duration="1s">KNOW MORE</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>-->
+            <!-- portfolio starts -->
+            <!--<section id="portfolio" class="portfolio">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xs-12 col-sm-offset-1 col-sm-10 col-md-offset-2 col-md-8 col-lg-offset-3 col-lg-6 text-center">
+                            <div class="portfolio-text wow fadeInUp">
+                                <h6>RECENT CREASTIVE WORKS</h6>
+                                <h1>OUR PORTFOLIO</h1>
+                                <hr class="hr-bg bg3">
+                                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+                            <div class="grid">
+                                <div class="grid-sizer"></div>
+                                <div class="gutter-sizer"></div>
+                                <div class="grid-item">
+                                    <div class="image-holder">
+                                        <img class="img-responsive big" alt="" src="images/home-portfolio-1.jpg">
+                                    </div>
+                                    <figcaption>
+                                        <div class="showcase-lead">
+                                            <h3 class="showcase-category">ICON SERT MILIUM <br>FOR WEB DESIGN</h3>
+                                            <span class="showcase-title">ICONS, WEB DESIGN, PSD</span>
+                                            <div class="showcase-cntrls">
+                                                <a href="#" class="icon-round icon-round-medium"><i class="icon dripicons-enter"></i></a>
+
+                                            </div>
+                                        </div>
+                                        <a href="#" class="icon-round icon-round-medium"><i class="icon dripicons-heart"></i></a>
+                                    </figcaption>
+                                </div>
+                                <div class="grid-item">
+                                    <div class="image-holder">
+                                        <img class="img-responsive" alt="" src="images/home-portfolio-2.jpg">
+                                    </div>
+                                    <figcaption>
+                                        <div class="showcase-lead">
+                                            <h3 class="showcase-category">ICON SERT MILIUM <br>FOR WEB DESIGN</h3>
+                                            <span class="showcase-title">ICONS, WEB DESIGN, PSD</span>
+                                            <div class="showcase-cntrls">
+                                                <a href="#" class="icon-round icon-round-medium"><i class="icon dripicons-enter"></i></a>
+                                            </div>
+                                        </div>
+                                        <a href="#" class="icon-round icon-round-medium"><i class="icon dripicons-heart"></i></a>
+                                    </figcaption>
+                                </div>
+                                <div class="grid-item">
+                                    <div class="image-holder">
+                                        <img class="img-responsive" alt="" src="images/home-portfolio-3.jpg">
+                                    </div>
+                                    <figcaption>
+                                        <div class="showcase-lead">
+                                            <h3 class="showcase-category">ICON SERT MILIUM <br>FOR WEB DESIGN</h3>
+                                            <span class="showcase-title">ICONS, WEB DESIGN, PSD</span>
+                                            <div class="showcase-cntrls">
+                                                <a href="#" class="icon-round icon-round-medium"><i class="icon dripicons-enter"></i></a>
+                                            </div>
+                                        </div>
+                                        <a href="#" class="icon-round icon-round-medium"><i class="icon dripicons-heart"></i></a>
+                                    </figcaption>
+                                </div>
+                                <div class="grid-item">
+                                    <div class="image-holder">
+                                        <img class="img-responsive" alt="" src="images/home-portfolio-4.jpg">
+                                    </div>
+                                    <figcaption>
+                                        <div class="showcase-lead">
+                                            <h3 class="showcase-category">ICON SERT MILIUM <br>FOR WEB DESIGN</h3>
+                                            <span class="showcase-title">ICONS, WEB DESIGN, PSD</span>
+                                            <div class="showcase-cntrls">
+                                                <a href="#" class="icon-round icon-round-medium"><i class="icon dripicons-enter"></i></a>
+                                            </div>
+                                        </div>
+                                        <a href="#" class="icon-round icon-round-medium"><i class="icon dripicons-heart"></i></a>
+                                    </figcaption>
+                                </div>
+                                <div class="grid-item">
+                                    <div class="image-holder">
+                                        <img class="img-responsive" alt="" src="images/home-portfolio-5.jpg">
+                                    </div>
+                                    <figcaption>
+                                        <div class="showcase-lead">
+                                            <h3 class="showcase-category">ICON SERT MILIUM <br>FOR WEB DESIGN</h3>
+                                            <span class="showcase-title">ICONS, WEB DESIGN, PSD</span>
+                                            <div class="showcase-cntrls">
+                                                <a href="#" class="icon-round icon-round-medium"><i class="icon dripicons-enter"></i></a>
+                                            </div>
+                                        </div>
+                                        <a href="#" class="icon-round icon-round-medium"><i class="icon dripicons-heart"></i></a>
+                                    </figcaption>
+                                </div>
+                                <div class="grid-item">
+                                    <div class="image-holder">
+                                        <img class="img-responsive" alt="" src="images/home-portfolio-6.jpg">
+                                    </div>
+                                    <figcaption>
+                                        <div class="showcase-lead">
+                                            <h3 class="showcase-category">ICON SERT MILIUM <br>FOR WEB DESIGN</h3>
+                                            <span class="showcase-title">ICONS, WEB DESIGN, PSD</span>
+                                            <div class="showcase-cntrls">
+                                                <a href="#" class="icon-round icon-round-medium"><i class="icon dripicons-enter"></i></a>
+                                            </div>
+                                        </div>
+                                        <a href="#" class="icon-round icon-round-medium"><i class="icon dripicons-heart"></i></a>
+                                    </figcaption>
+                                </div>
+                                <div class="grid-item">
+                                    <div class="image-holder">
+                                        <img class="img-responsive" alt="" src="images/home-portfolio-7.jpg">
+                                    </div>
+                                    <figcaption>
+                                        <div class="showcase-lead">
+                                            <h3 class="showcase-category">ICON SERT MILIUM <br>FOR WEB DESIGN</h3>
+                                            <span class="showcase-title">ICONS, WEB DESIGN, PSD</span>
+                                            <div class="showcase-cntrls">
+                                                <a href="#" class="icon-round icon-round-medium"><i class="icon dripicons-enter"></i></a>
+                                            </div>
+                                        </div>
+                                        <a href="#" class="icon-round icon-round-medium"><i class="icon dripicons-heart"></i></a>
+                                    </figcaption>
+                                </div>
+                                <div class="grid-item">
+                                    <div class="image-holder">
+                                        <img class="img-responsive" alt="" src="images/home-portfolio-8.jpg">
+                                    </div>
+                                    <figcaption>
+                                        <div class="showcase-lead">
+                                            <h3 class="showcase-category">ICON SERT MILIUM <br>FOR WEB DESIGN</h3>
+                                            <span class="showcase-title">ICONS, WEB DESIGN, PSD</span>
+                                            <div class="showcase-cntrls">
+                                                <a href="#" class="icon-round icon-round-medium"><i class="icon dripicons-enter"></i></a>
+                                            </div>
+                                        </div>
+                                        <a href="#" class="icon-round icon-round-medium"><i class="icon dripicons-heart"></i></a>
+                                    </figcaption>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 col-xs-12 text-center">
+                            <a href="#" class="btn btn-secondary">VIEW ALL</a>
+                        </div>
+                    </div>
+                </div>
+            </section>-->
+            <!-- cta starts -->
+            <!--<section id="cta" class="cta">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xs-12 col-sm-12 col-md-8 col-lg-9">
+                            <div class="buynow-text">
+                                <h1 class="slider-heading buynow-head">The most impressive template you'll find</h1>
+                            </div>
+                        </div>
+                        <div class="col-xs-12 col-sm-12 col-md-4 col-lg-3 text-right">
+                            <div class="buynow-button">
+                                <a href="#" class="btn btn-default">BUY THIS NOW</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>-->
+            <!-- meet-our-team starts -->
+            <!--<section id="meet-our-team" class="meet-our-team">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xs-12 col-sm-offset-1 col-sm-10 col-md-offset-2 col-md-8 col-lg-offset-3 col-lg-6 text-center">
+                            <div class="team-text wow fadeInUp">
+                                <h6>MEET OUR TEAM</h6>
+                                <h1>CREATIVE TEAM</h1>
+                                <hr class="hr-bg bg3">
+                                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="owl-team-carousel owl-theme">
+                            <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+                                <div class="item">
+                                    <img class="img-responsive" src="images/team-1.jpg" alt="">
+                                    <div class="team-content">
+                                        <h3 class="team-title">EDDIE PUNCHLOCK</h3>
+                                        <span class="team-designation">DESIGNER AND DEVELOPER</span>
+                                        <ul class="team_contact">
+                                            <li>
+                                                <a href="#">
+                                                    <i class="icon dripicons-mail"></i>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="team-prof">
+                                        <h3 class="team-title">EDDIE PUNCHLOCK</h3>
+                                        <span class="team-designation">DESIGNER AND DEVELOPER</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+                                <div class="item">
+                                    <img class="img-responsive" src="images/team-2.jpg" alt="">
+                                    <div class="team-content text-center">
+                                        <h3 class="team-title">EDDIE PUNCHLOCK</h3>
+                                        <span class="team-designation">DESIGNER AND DEVELOPER</span>
+                                        <ul class="team_contact">
+                                            <li>
+                                                <a href="#">
+                                                    <i class="icon dripicons-mail"></i>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="team-prof text-center">
+                                        <h3 class="team-title">EDDIE PUNCHLOCK</h3>
+                                        <span class="team-designation">DESIGNER AND DEVELOPER</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+                                <div class="item">
+                                    <img class="img-responsive" src="images/team-3.jpg" alt="">
+                                    <div class="team-content">
+                                        <h3 class="team-title">EDDIE PUNCHLOCK</h3>
+                                        <span class="team-designation">DESIGNER AND DEVELOPER</span>
+                                        <ul class="team_contact">
+                                            <li>
+                                                <a href="#">
+                                                    <i class="icon dripicons-mail"></i>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="team-prof">
+                                        <h3 class="team-title">EDDIE PUNCHLOCK</h3>
+                                        <span class="team-designation">DESIGNER AND DEVELOPER</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+                                <div class="item">
+                                    <img class="img-responsive" src="images/team-1.jpg" alt="">
+                                    <div class="team-content">
+                                        <h3 class="team-title">EDDIE PUNCHLOCK</h3>
+                                        <span class="team-designation">DESIGNER AND DEVELOPER</span>
+                                        <ul class="team_contact">
+                                            <li>
+                                                <a href="#">
+                                                    <i class="icon dripicons-mail"></i>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="team-prof">
+                                        <h3 class="team-title">EDDIE PUNCHLOCK</h3>
+                                        <span class="team-designation">DESIGNER AND DEVELOPER</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+                                <div class="item">
+                                    <img class="img-responsive" src="images/team-2.jpg" alt="">
+                                    <div class="team-content text-center">
+                                        <h3 class="team-title">EDDIE PUNCHLOCK</h3>
+                                        <span class="team-designation">DESIGNER AND DEVELOPER</span>
+                                        <ul class="team_contact">
+                                            <li>
+                                                <a href="#">
+                                                    <i class="icon dripicons-mail"></i>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="team-prof text-center">
+                                        <h3 class="team-title">EDDIE PUNCHLOCK</h3>
+                                        <span class="team-designation">DESIGNER AND DEVELOPER</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+                                <div class="item">
+                                    <img class="img-responsive" src="images/team-3.jpg" alt="">
+                                    <div class="team-content">
+                                        <h3 class="team-title">EDDIE PUNCHLOCK</h3>
+                                        <span class="team-designation">DESIGNER AND DEVELOPER</span>
+                                        <ul class="team_contact">
+                                            <li>
+                                                <a href="#">
+                                                    <i class="icon dripicons-mail"></i>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="team-prof">
+                                        <h3 class="team-title">EDDIE PUNCHLOCK</h3>
+                                        <span class="team-designation">DESIGNER AND DEVELOPER</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+                                <div class="item">
+                                    <img class="img-responsive" src="images/team-1.jpg" alt="">
+                                    <div class="team-content">
+                                        <h3 class="team-title">EDDIE PUNCHLOCK</h3>
+                                        <span class="team-designation">DESIGNER AND DEVELOPER</span>
+                                        <ul class="team_contact">
+                                            <li>
+                                                <a href="#">
+                                                    <i class="icon dripicons-mail"></i>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="team-prof">
+                                        <h3 class="team-title">EDDIE PUNCHLOCK</h3>
+                                        <span class="team-designation">DESIGNER AND DEVELOPER</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>-->
+            <!--<section id="about_what_we_do" class="about_what_we_do about_what_we_do_border">
+                <div class="container">
+                    <div class="what_we_do_points">
+                        <div class="row">
+                        <div class="col-xs-12 col-sm-offset-1 col-sm-10 col-md-offset-2 col-md-8 col-lg-offset-3 col-lg-6 text-center">
+                            <div class="plan-text wow fadeInUp">
+                                <h6>ITELERIC</h6>
+                                <h1>DEPLOYMENT PLANS</h1>
+                                <hr class="hr-bg bg3">
+                                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since.</p>
+                            </div>
+                        </div>
+                    </div>
+                        <div class="row">
+                            <div class="col-xs-12 col-sm-6 col-md-4 col-lg-4 fadeInLeft wow" data-wow-duration="1s" style="visibility: visible; animation-duration: 1s; animation-name: fadeInLeft;">
+                                <div class="creative_design text-center">
+                                    <a href="#"><i class="icon dripicons-jewel"></i></a>
+                                    <h1 class="services-heading">Naperville</h1>
+                                    <hr class="home2-hr">
+                                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry and typesetting industry. </p>
+                                </div>
+                            </div>
+                            <div class="col-xs-12 col-sm-6 col-md-4 col-lg-4 fadeInUp wow" data-wow-duration="1s" style="visibility: visible; animation-duration: 1s; animation-name: fadeInUp;">
+                                <div class="creative_design text-center">
+                                    <a href="#"><i class="icon dripicons-scale"></i></a>
+                                    <h1 class="services-heading">Oakbrook</h1>
+                                    <hr class="home2-hr">
+                                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry and typesetting industry. </p>
+                                </div>
+                            </div>
+                            <div class="col-xs-12 col-sm-6 col-sm-offset-3 col-md-4 col-md-offset-0 col-lg-4 col-lg-offset-0 fadeInRight wow" data-wow-duration="1s" style="visibility: visible; animation-duration: 1s; animation-name: fadeInRight;">
+                                <div class="creative_design text-center">
+                                    <a href="#"><i class="icon dripicons-broadcast"></i></a>
+                                    <h1 class="services-heading">Warrenville</h1>
+                                    <hr class="home2-hr">
+                                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry and typesetting industry. </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>-->
+            <!-- testimonials starts -->
+            <!--<section id="testimonials" class="testimonials">
+                <div class="layer">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-xs-12 col-sm-12 col-md-12 col-lg-offset-1 col-lg-10">
+                                <div id="testimonial-slider" class="owl-carousel">
+                                    <div class="testimonial">
+                                        <div class="testimonial-content">
+                                            <div class="pic">
+                                                <img class="" src="images/testi-1.png" alt="">
+                                            </div>
+                                            <span class="title">WILLIAMSON</span>
+                                            <span class="post">WEB DEVELOPER</span>
+                                        </div>
+                                        <p class="description">
+                                            This ipsum dolor sit amet, consectetur adipiscing elit. Nullam dolor tellus, efficitur ut tortor id, molestie egestas nibh. In blandit ex at erat vehicula molestie.
+                                        </p>
+                                    </div>
+                                    <div class="testimonial">
+                                        <div class="testimonial-content">
+                                            <div class="pic">
+                                                <img class="" src="images/testi-2.png" alt="">
+                                            </div>
+                                            <span class="title">KRISTIANA</span>
+                                            <span class="post">WEB DESIGNER</span>
+                                        </div>
+                                        <p class="description">
+                                            This ipsum dolor sit amet, consectetur adipiscing elit. Nullam dolor tellus, efficitur ut tortor id, molestie egestas nibh. In blandit ex at erat vehicula molestie.
+                                        </p>
+                                    </div>
+                                    <div class="testimonial">
+                                        <div class="testimonial-content">
+                                            <div class="pic">
+                                                <img class="" src="images/testi-4.jpg" alt="">
+                                            </div>
+                                            <span class="title">JOE BOTTS</span>
+                                            <span class="post">WEB DEVELOPER</span>
+                                        </div>
+                                        <p class="description">
+                                            This ipsum dolor sit amet, consectetur adipiscing elit. Nullam dolor tellus, efficitur ut tortor id, molestie egestas nibh. In blandit ex at erat vehicula molestie.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>-->
+            <!-- blog-post starts -->
+            <!-- pricing-plan starts -->
+            <!--<section id="clients" class="clients">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xs-12 col-sm-offset-1 col-sm-10 col-md-offset-2 col-md-8 col-lg-offset-3 col-lg-6 text-center">
+                            <div class="client-text wow fadeInUp">
+                                <h6>OUR BEST CLIENTS LOGOS</h6>
+                                <h1>THE CLIENTS</h1>
+                                <hr class="hr-bg bg3">
+                                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+                            <div class="owl-logo-carousel owl-theme">
+                                <div class="item">
+                                    <img class="img-responsive" src="images/client-1.jpg" alt="logo-1">
+                                </div>
+                                <div class="item">
+                                    <img class="img-responsive" src="images/client-2.jpg" alt="logo-1">
+                                </div>
+                                <div class="item">
+                                    <img class="img-responsive" src="images/client-3.jpg" alt="logo-1">
+                                </div>
+                                <div class="item">
+                                    <img class="img-responsive" src="images/client-4.jpg" alt="logo-1">
+                                </div>
+                                <div class="item">
+                                    <img class="img-responsive" src="images/client-1.jpg" alt="logo-1">
+                                </div>
+                                <div class="item">
+                                    <img class="img-responsive" src="images/client-2.jpg" alt="logo-1">
+                                </div>
+                                <div class="item">
+                                    <img class="img-responsive" src="images/client-3.jpg" alt="logo-1">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>-->
+            <!-- video-background starts -->
+            <!--<section id="video-background" class="video-background">
+                <div class="layer">
+                    <div class="container-fluid">
+                        <div class="row">
+                            <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 no-padding">
+                                <div class="video text-center">
+                                    <ul>
+                                        <li class="hvr-pulse"><a data-toggle="modal" data-target="#myModal"><i class="icon dripicons-media-play "></i></a></li>
+                                    </ul>
+                                </div>
+                                 Modal
+                                <div class="modal fade" id="myModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                                    <div class="modal-dialog" role="document" style="width:100%;">
+                                        <div class="modal-content">
+                                            <div class="modal-body">
+                                                <div class="embed-responsive embed-responsive-16by9">
+                                                    <video>https://youtu.be/o19p7pAQUj4
+                                                        <source src="video/tri-country-sales.mp4" controls autoplay type="video/mp4">
+                                                    </video>
+                                                    <iframe id="video-bg" width="100%" height="auto" controls src="https://www.youtube.com/embed/o19p7pAQUj4?controls=0&amp;showinfo=0&amp;modestbranding=1&amp;wmode=transparent&amp;enablejsapi=1"></iframe>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>-->
+            <!-- clients starts -->
+            <!-- get-in-touch starts -->
+            <section id="get-in-touch" class="get-in-touch">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-xs-12 col-sm-6 col-md-7 col-lg-5 contactus-image no-padding">
+                            <img src="images/contact_us_img.jpg" class="img-reponsive images-height" />
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-5 col-lg-6 col-lg-offset-1 form-section">
+                            <div class="contact-text">
+                                <h6>GET IN TOUCH</h6>
+                                <h1>CONTACT</h1>
+                                <hr class="hr-bg">
+                                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's</p>
+                            </div>
+                            <form id="registrationForm" class="contact-form form-horizontal" data-fv-framework="bootstrap" data-fv-icon-valid="glyphicon glyphicon-ok" data-fv-icon-invalid="glyphicon glyphicon-remove" data-fv-icon-validating="glyphicon glyphicon-refresh">
+
+                                <div class="form-group">
+                                    <div class="col-xs-12 col-sm-6 col-md-6 col-lg-6">
+                                        <input type="text" class="form-control" name="name" placeholder="Name" data-fv-row=".col-xs-6" data-fv-notempty="true" data-fv-notempty-message="The name is required" />
+                                    </div>
+
+                                    <div class="col-xs-12 col-sm-6 col-md-6 col-lg-6">
+                                        <input type="text" class="form-control" name="email" placeholder="Email" data-fv-row=".col-xs-6" data-fv-notempty="true" data-fv-notempty-message="The email address is required" data-fv-emailaddress="true" data-fv-emailaddress-message="The input is not a valid email address" />
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+                                        <input type="text" class="form-control" name="web" placeholder="Website (optional)" data-fv-notempty="true" data-fv-notempty-message="The website is required" data-fv-uri="true" data-fv-uri-message="The website address is not valid" />
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+                                        <textarea id="message" cols="50" rows="4" class="form-control" placeholder="Message" name="message" data-fv-notempty="true" data-fv-stringlength="true" data-fv-stringlength-max="200" data-fv-stringlength-message="The message must be less than 200 characters" data-fv-notempty-message="The message is required"></textarea>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <div class="col-xs-12 text-right contact-button">
+                                        <button type="submit" class="btn btn-primary" mailto:soundraya@vaahosttech.com name="signup" value="Sign up">SEND MESSAGE</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <!-- footer starts -->
+    <section id="footer" class="footer">
+        <div class="container foote-btm">
+            <div class="row">
+                <div class="col-xs-12 col-sm-6 col-md-6 col-lg-3 footer-responsive-media">
+                    <div class="logo-image">
+                        <a href="#">
+                            <img src="images/logo.png" alt="logo-image" />
+                        </a>
+                    </div>
+                    <div class="booss-details">
+                        <p class="footer-logo-info">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam vehicula mollis urna vel dignissim. <a href="#">Read More</a></p>
+
+                    </div>
+                    <ul class="quick_links clearfix">
+                        <li><a href="#">Orders</a></li>
+                        <li><a href="#">Sign Up</a></li>
+
+
+                    </ul>
+                </div>
+                <div class="col-xs-12 col-sm-6 col-md-6 col-lg-3 footer-responsive-media">
+                    <h6 class="creative-sub-heading">Quick Links</h6>
+                    <ul class="quick_links clearfix">
+                        <li><a href="#">Support</a></li>
+                        <li><a href="#">History</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Plans</a></li>
+
+                    </ul>
+
+                </div>
+                <div class="col-xs-12 col-sm-6 col-md-6 col-lg-3 footer-responsive-media">
+                    <h6 class="creative-sub-heading">Quick Links</h6>
+                    <ul class="quick_links clearfix">
+                        <li><a href="#">Franchise Opportunities</a></li>
+                        <li><a href="#">Why Speed Matters</a></li>
+                        <li><a href="#">Expansion Plans</a></li>
+                        <li><a href="#">Residental</a></li>
+                        <li><a href="#">Business</a></li>
+                    </ul>
+                </div>
+                <div class="col-xs-12 col-sm-6 col-md-6 col-lg-3">
+                    <h6 class="creative-sub-heading">Quick Links</h6>
+                    <ul class="quick_links clearfix">
+                        <li><a href="#">Commericial Manager</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Work for Us</a></li>
+                        <li><a href="#">Privacy & Terms</a></li>
+                        <li><a href="#">Pricing</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="copyright-container">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xs-12 col-sm-9 col-md-9 col-lg-9">
+                        <p class="copyrights boss-slider-info">&copy; 2017.All rights reserved.</p>
+                    </div>
+                    <div class="col-xs-12 col-sm-3 col-md-3 col-lg-3">
+                        <div class="footer-social-icons">
+                            <a href="#" class="footer-icon-link facebook"><i class="fa fa-facebook " aria-hidden="true"></i></a>
+                            <a href="#" class="footer-icon-link twitter"><i class="fa fa-twitter" aria-hidden="true"></i></a>
+                            <a href="#" class="footer-icon-link google-plus"><i class="fa fa-google-plus" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="js/jquery.min.js"></script>
+    <script type="text/javascript" src="js/formValidation.min.js"></script>
+    <script type="text/javascript" src="js/bootstrap.min.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script src="js/imagesloaded.pkgd.js"></script>
+    <script src="js/isotope.pkgd.min.js"></script>
+    <script type="text/javascript" src="js/packery-mode.pkgd.min.js"></script>
+    <script type="text/javascript" src="js/owl.carousel.min.js"></script>
+    <script type="text/javascript" src="js/sliders.js"></script>
+    <script>
+		$(document).ready(function(){
+			$('.search-icon').click(function(){
+				$('body').toggleClass('search_box')
+				$('body').removeClass('check_avaliability_box')
+			});
+			$('.check_avaliability').click(function(){
+				$('body').toggleClass('check_avaliability_box')
+				$('body').removeClass('search_box')
+			});
+
+			$('.go_password').click(function(){
+				$('.login_sec').hide();
+				$('.forgot_sec').show();
+			});
+			$('.back_login').click(function(){
+				$('.login_sec').show();
+				$('.forgot_sec').hide();
+			});
+
+		});
+    </script>
+
+
+</body>
+
+
+
+</html>
